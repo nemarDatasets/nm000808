@@ -5,5 +5,7 @@
   "NIRSSourceOptodeCount": 15,
   "NIRSDetectorOptodeCount": 15,
   "RecordingDuration": 328.212,
-  "RecordingType": "continuous"
+  "RecordingType": "continuous",
+  "Manufacturer": "OBELAB",
+  "ManufacturersModelName": "NIRSIT Lite"
 }

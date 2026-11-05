@@ -19,7 +19,7 @@ Charitable fundraising increasingly relies on online crowdfunding platforms. Pro
 
 - Recordings converted: 64 of 64 selected (table files in the release); subjects: 64; total duration: 6.025 h.
 - fNIRS recording files found by the census, by format: {'table': 64}. Only the table files were converted.
-- Other files in the release, not converted (file type: count, from the census inventory): {'xlsx': 64, 'tif': 6, 'xls': 2}. They stay available from the source repository.
+- Other files in the release, not converted (file type: count, from the census inventory): {'tif': 6, 'xls': 2}. They stay available from the source repository.
 - Tasks (BIDS task labels): donation.
 - BIDS channel types in the converted files (channel count over all runs): {'NIRSCWAMPLITUDE': 1920}. channels.tsv units are n/a unless the SNIRF file states a dataUnit.
 
@@ -40,6 +40,10 @@ Charitable fundraising increasingly relies on online crowdfunding platforms. Pro
 - Original files are not included under sourcedata/ in this copy (they keep acquisition dates and source folder names that this copy removes); they remain available from the source repository.
 - Notes from the readers: one recording released as 1 files (d780, d850); channels merged, time from the first file; signal table without a probe layout: source/detector indices are the table channel numbers.
 
+## Known issues
+
+- Raw light intensity as released contains zero or negative samples in 2 of 64 runs (3 of 1920 channel recordings; 0.1% of all samples). Light intensity is positive, so these are dark or disconnected channels, or values from which the device or export subtracted an offset; the release does not say which. The values are kept as released, so a logarithmic optical-density conversion is undefined for these samples.
+
 ## Optode positions
 
 - The converted recording files carry no optode positions. Probe layouts or positions kept in other files of the release (for example probeInfo.mat or layout files) are not converted; optodes.tsv lists the optodes with n/a coordinates.
@@ -55,4 +59,3 @@ Charitable fundraising increasingly relies on online crowdfunding platforms. Pro
 - channel source/detector pairing only in the paper's Fig 1: source/detector indices are the channel numbers 1-15.
 - Short_ch (ch16-21, all 0 in the inspected file) and Add_info (IMU, gains) sheets not converted; signal unit not stated -> n/a.
 - Marker codes from the D780 sheet kept as trial_type codes (meaning not stated in the release); the D850 Marker column is identical in the checked file.
-
