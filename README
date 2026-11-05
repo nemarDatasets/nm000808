@@ -1,4 +1,4 @@
-# Charitable crowdfunding donation-intention estimation depending on emotional project images using fNIRS-based functional connectivity (fNIRS)
+# fNIRS of donation intention for emotional crowdfunding images (Bak et al. 2024)
 
 Private NEMAR copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SNIRF). It is not for publication by this deposit; please obtain and cite the original release.
 
@@ -59,3 +59,11 @@ Charitable fundraising increasingly relies on online crowdfunding platforms. Pro
 - channel source/detector pairing only in the paper's Fig 1: source/detector indices are the channel numbers 1-15.
 - Short_ch (ch16-21, all 0 in the inspected file) and Add_info (IMU, gains) sheets not converted; signal unit not stated -> n/a.
 - Marker codes from the D780 sheet kept as trial_type codes (meaning not stated in the release); the D850 Marker column is identical in the checked file.
+
+## Source data, code and quality checks (version 1.0.2)
+
+- sourcedata/figshare_7223389/: the original release files exactly as downloaded (see sourcedata/README for origin, retrieval date, checksums, licence and the files left out by the privacy screen).
+- code/: the conversion code and inputs used for this copy, run.sh to reproduce it from sourcedata/, review and gate reports.
+- code/processing/: one-command fNIRS processing (`python code/processing/fnirs_pipeline.py --config code/processing/config.py`), see code/processing/README.
+- code/qc/: unit check OK (raw (note): 7% of channels have non-positive samples, 7% a median <= 0 (dark / disconnected channels or a device offset; most channels positive)); channel layout CONSISTENT, 6 outlier recordings.
+- sourcedata/paper/10.1371_journal.pone.0303144.pdf: open-access PDF of the paper (CC-BY).

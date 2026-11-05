@@ -1,0 +1,18 @@
+{
+ "id": "figshare_collection_7223389",
+ "cid": "figshare_collection:7223389",
+ "decision": "convert",
+ "reason": "",
+ "family": "table",
+ "fam_order": "4",
+ "hours": "6.03",
+ "participants": "64",
+ "format": "generic:xlsx",
+ "device": "unknown",
+ "licence": "unknown",
+ "size_gb": "0.07",
+ "n_files": "9",
+ "bids_compliant": "no",
+ "local_path": "/voyager/ceph/groups/sdp190/bpinto/fnirs500-20261103/data/figshare_collection/7223389",
+ "title": "Charitable crowdfunding donation-intention estimation depending on emotional project images using fNIRS-based functional connectivity Charitable crowd"
+}

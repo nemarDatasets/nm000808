@@ -1,0 +1,3226 @@
+{
+  "id": "figshare_collection_7223389",
+  "cid": "figshare_collection:7223389",
+  "format": "table",
+  "formats_seen": {
+    "table": 64,
+    "duplicates_by_fingerprint": 0
+  },
+  "n_selected": 64,
+  "recordings": [
+    {
+      "bids": "sub-01/nirs/sub-01_task-donation_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "xlsx"
+      ],
+      "source_files": 1,
+      "n_times_src": 2755,
+      "n_times_out": 2755,
+      "n_ch_src": 30,
+      "n_ch_out": 30,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 8.138020833332725,
+      "fs_out": 8.138020833332725,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 10,
+      "events_out": 10,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 2755,
+      "mne_n_ch": 30,
+      "notes": [
+        "one recording released as 1 files (d780, d850); channels merged, time from the first file",
+        "signal table without a probe layout: source/detector indices are the table channel numbers"
+      ],
+      "events_stats": {
+        "raw_rows": 10,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 10,
+      "events_tsv": 10,
+      "events_max_onset_s": 301.17888,
+      "events_min_onset_s": 28.01664,
+      "events_onset_unparsable": 0,
+      "fs": 8.13802,
+      "duration_s": 338.534,
+      "pos_dim": 0,
+      "n_channels": 30,
+      "types": {
+        "NIRSCWAMPLITUDE": 30
+      }
+    },
+    {
+      "bids": "sub-10/nirs/sub-10_task-donation_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "xlsx"
+      ],
+      "source_files": 1,
+      "n_times_src": 2704,
+      "n_times_out": 2704,
+      "n_ch_src": 30,
+      "n_ch_out": 30,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 8.138020833332725,
+      "fs_out": 8.138020833332725,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 10,
+      "events_out": 10,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 2704,
+      "mne_n_ch": 30,
+      "notes": [
+        "one recording released as 1 files (d780, d850); channels merged, time from the first file",
+        "signal table without a probe layout: source/detector indices are the table channel numbers"
+      ],
+      "events_stats": {
+        "raw_rows": 10,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 10,
+      "events_tsv": 10,
+      "events_max_onset_s": 294.54336,
+      "events_min_onset_s": 21.504,
+      "events_onset_unparsable": 0,
+      "fs": 8.13802,
+      "duration_s": 332.268,
+      "pos_dim": 0,
+      "n_channels": 30,
+      "types": {
+        "NIRSCWAMPLITUDE": 30
+      }
+    },
+    {
+      "bids": "sub-11/nirs/sub-11_task-donation_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "xlsx"
+      ],
+      "source_files": 1,
+      "n_times_src": 2766,
+      "n_times_out": 2766,
+      "n_ch_src": 30,
+      "n_ch_out": 30,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 8.138020833332725,
+      "fs_out": 8.138020833332725,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 10,
+      "events_out": 10,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 2766,
+      "mne_n_ch": 30,
+      "notes": [
+        "one recording released as 1 files (d780, d850); channels merged, time from the first file",
+        "signal table without a probe layout: source/detector indices are the table channel numbers"
+      ],
+      "events_stats": {
+        "raw_rows": 10,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 10,
+      "events_tsv": 10,
+      "events_max_onset_s": 291.96288,
+      "events_min_onset_s": 18.80064,
+      "events_onset_unparsable": 0,
+      "fs": 8.13802,
+      "duration_s": 339.886,
+      "pos_dim": 0,
+      "n_channels": 30,
+      "types": {
+        "NIRSCWAMPLITUDE": 30
+      }
+    },
+    {
+      "bids": "sub-12/nirs/sub-12_task-donation_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "xlsx"
+      ],
+      "source_files": 1,
+      "n_times_src": 2688,
+      "n_times_out": 2688,
+      "n_ch_src": 30,
+      "n_ch_out": 30,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 8.138020833332725,
+      "fs_out": 8.138020833332725,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 10,
+      "events_out": 10,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 2688,
+      "mne_n_ch": 30,
+      "notes": [
+        "one recording released as 1 files (d780, d850); channels merged, time from the first file",
+        "signal table without a probe layout: source/detector indices are the table channel numbers"
+      ],
+      "events_stats": {
+        "raw_rows": 10,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 10,
+      "events_tsv": 10,
+      "events_max_onset_s": 292.20864,
+      "events_min_onset_s": 19.0464,
+      "events_onset_unparsable": 0,
+      "fs": 8.13802,
+      "duration_s": 330.301,
+      "pos_dim": 0,
+      "n_channels": 30,
+      "types": {
+        "NIRSCWAMPLITUDE": 30
+      }
+    },
+    {
+      "bids": "sub-13/nirs/sub-13_task-donation_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "xlsx"
+      ],
+      "source_files": 1,
+      "n_times_src": 2709,
+      "n_times_out": 2709,
+      "n_ch_src": 30,
+      "n_ch_out": 30,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 8.138020833332725,
+      "fs_out": 8.138020833332725,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 10,
+      "events_out": 10,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 2709,
+      "mne_n_ch": 30,
+      "notes": [
+        "one recording released as 1 files (d780, d850); channels merged, time from the first file",
+        "signal table without a probe layout: source/detector indices are the table channel numbers"
+      ],
+      "events_stats": {
+        "raw_rows": 10,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 10,
+      "events_tsv": 10,
+      "events_max_onset_s": 294.66624,
+      "events_min_onset_s": 22.1184,
+      "events_onset_unparsable": 0,
+      "fs": 8.13802,
+      "duration_s": 332.882,
+      "pos_dim": 0,
+      "n_channels": 30,
+      "types": {
+        "NIRSCWAMPLITUDE": 30
+      }
+    },
+    {
+      "bids": "sub-14/nirs/sub-14_task-donation_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "xlsx"
+      ],
+      "source_files": 1,
+      "n_times_src": 2774,
+      "n_times_out": 2774,
+      "n_ch_src": 30,
+      "n_ch_out": 30,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 8.138020833332725,
+      "fs_out": 8.138020833332725,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 10,
+      "events_out": 10,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 2774,
+      "mne_n_ch": 30,
+      "notes": [
+        "one recording released as 1 files (d780, d850); channels merged, time from the first file",
+        "signal table without a probe layout: source/detector indices are the table channel numbers"
+      ],
+      "events_stats": {
+        "raw_rows": 10,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 10,
+      "events_tsv": 10,
+      "events_max_onset_s": 295.89504,
+      "events_min_onset_s": 22.85568,
+      "events_onset_unparsable": 0,
+      "fs": 8.13802,
+      "duration_s": 340.869,
+      "pos_dim": 0,
+      "n_channels": 30,
+      "types": {
+        "NIRSCWAMPLITUDE": 30
+      }
+    },
+    {
+      "bids": "sub-15/nirs/sub-15_task-donation_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "xlsx"
+      ],
+      "source_files": 1,
+      "n_times_src": 2790,
+      "n_times_out": 2790,
+      "n_ch_src": 30,
+      "n_ch_out": 30,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 8.138020833332725,
+      "fs_out": 8.138020833332725,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 10,
+      "events_out": 10,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 2790,
+      "mne_n_ch": 30,
+      "notes": [
+        "one recording released as 1 files (d780, d850); channels merged, time from the first file",
+        "signal table without a probe layout: source/detector indices are the table channel numbers"
+      ],
+      "events_stats": {
+        "raw_rows": 10,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 10,
+      "events_tsv": 10,
+      "events_max_onset_s": 305.11104,
+      "events_min_onset_s": 31.9488,
+      "events_onset_unparsable": 0,
+      "fs": 8.13802,
+      "duration_s": 342.835,
+      "pos_dim": 0,
+      "n_channels": 30,
+      "types": {
+        "NIRSCWAMPLITUDE": 30
+      }
+    },
+    {
+      "bids": "sub-16/nirs/sub-16_task-donation_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "xlsx"
+      ],
+      "source_files": 1,
+      "n_times_src": 2766,
+      "n_times_out": 2766,
+      "n_ch_src": 30,
+      "n_ch_out": 30,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 8.138020833332725,
+      "fs_out": 8.138020833332725,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 10,
+      "events_out": 10,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 2766,
+      "mne_n_ch": 30,
+      "notes": [
+        "one recording released as 1 files (d780, d850); channels merged, time from the first file",
+        "signal table without a probe layout: source/detector indices are the table channel numbers"
+      ],
+      "events_stats": {
+        "raw_rows": 10,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 10,
+      "events_tsv": 10,
+      "events_max_onset_s": 302.2848,
+      "events_min_onset_s": 29.24544,
+      "events_onset_unparsable": 0,
+      "fs": 8.13802,
+      "duration_s": 339.886,
+      "pos_dim": 0,
+      "n_channels": 30,
+      "types": {
+        "NIRSCWAMPLITUDE": 30
+      }
+    },
+    {
+      "bids": "sub-17/nirs/sub-17_task-donation_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "xlsx"
+      ],
+      "source_files": 1,
+      "n_times_src": 2702,
+      "n_times_out": 2702,
+      "n_ch_src": 30,
+      "n_ch_out": 30,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 8.138020833332725,
+      "fs_out": 8.138020833332725,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 10,
+      "events_out": 10,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 2702,
+      "mne_n_ch": 30,
+      "notes": [
+        "one recording released as 1 files (d780, d850); channels merged, time from the first file",
+        "signal table without a probe layout: source/detector indices are the table channel numbers"
+      ],
+      "events_stats": {
+        "raw_rows": 10,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 10,
+      "events_tsv": 10,
+      "events_max_onset_s": 294.54336,
+      "events_min_onset_s": 21.504,
+      "events_onset_unparsable": 0,
+      "fs": 8.13802,
+      "duration_s": 332.022,
+      "pos_dim": 0,
+      "n_channels": 30,
+      "types": {
+        "NIRSCWAMPLITUDE": 30
+      }
+    },
+    {
+      "bids": "sub-18/nirs/sub-18_task-donation_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "xlsx"
+      ],
+      "source_files": 1,
+      "n_times_src": 2880,
+      "n_times_out": 2880,
+      "n_ch_src": 30,
+      "n_ch_out": 30,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 8.138020833332725,
+      "fs_out": 8.138020833332725,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 10,
+      "events_out": 10,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 2880,
+      "mne_n_ch": 30,
+      "notes": [
+        "one recording released as 1 files (d780, d850); channels merged, time from the first file",
+        "signal table without a probe layout: source/detector indices are the table channel numbers"
+      ],
+      "events_stats": {
+        "raw_rows": 10,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 10,
+      "events_tsv": 10,
+      "events_max_onset_s": 315.55584,
+      "events_min_onset_s": 39.936,
+      "events_onset_unparsable": 0,
+      "fs": 8.13802,
+      "duration_s": 353.894,
+      "pos_dim": 0,
+      "n_channels": 30,
+      "types": {
+        "NIRSCWAMPLITUDE": 30
+      }
+    },
+    {
+      "bids": "sub-19/nirs/sub-19_task-donation_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "xlsx"
+      ],
+      "source_files": 1,
+      "n_times_src": 2692,
+      "n_times_out": 2692,
+      "n_ch_src": 30,
+      "n_ch_out": 30,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 8.138020833332725,
+      "fs_out": 8.138020833332725,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 10,
+      "events_out": 10,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 2692,
+      "mne_n_ch": 30,
+      "notes": [
+        "one recording released as 1 files (d780, d850); channels merged, time from the first file",
+        "signal table without a probe layout: source/detector indices are the table channel numbers"
+      ],
+      "events_stats": {
+        "raw_rows": 10,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 10,
+      "events_tsv": 10,
+      "events_max_onset_s": 292.57728,
+      "events_min_onset_s": 19.53792,
+      "events_onset_unparsable": 0,
+      "fs": 8.13802,
+      "duration_s": 330.793,
+      "pos_dim": 0,
+      "n_channels": 30,
+      "types": {
+        "NIRSCWAMPLITUDE": 30
+      }
+    },
+    {
+      "bids": "sub-02/nirs/sub-02_task-donation_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "xlsx"
+      ],
+      "source_files": 1,
+      "n_times_src": 2698,
+      "n_times_out": 2698,
+      "n_ch_src": 30,
+      "n_ch_out": 30,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 8.138020833332725,
+      "fs_out": 8.138020833332725,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 10,
+      "events_out": 10,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 2698,
+      "mne_n_ch": 30,
+      "notes": [
+        "one recording released as 1 files (d780, d850); channels merged, time from the first file",
+        "signal table without a probe layout: source/detector indices are the table channel numbers"
+      ],
+      "events_stats": {
+        "raw_rows": 10,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 10,
+      "events_tsv": 10,
+      "events_max_onset_s": 293.56032,
+      "events_min_onset_s": 18.06336,
+      "events_onset_unparsable": 0,
+      "fs": 8.13802,
+      "duration_s": 331.53,
+      "pos_dim": 0,
+      "n_channels": 30,
+      "types": {
+        "NIRSCWAMPLITUDE": 30
+      }
+    },
+    {
+      "bids": "sub-20/nirs/sub-20_task-donation_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "xlsx"
+      ],
+      "source_files": 1,
+      "n_times_src": 2713,
+      "n_times_out": 2713,
+      "n_ch_src": 30,
+      "n_ch_out": 30,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 8.138020833332725,
+      "fs_out": 8.138020833332725,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 10,
+      "events_out": 10,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 2713,
+      "mne_n_ch": 30,
+      "notes": [
+        "one recording released as 1 files (d780, d850); channels merged, time from the first file",
+        "signal table without a probe layout: source/detector indices are the table channel numbers"
+      ],
+      "events_stats": {
+        "raw_rows": 10,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 10,
+      "events_tsv": 10,
+      "events_max_onset_s": 295.89504,
+      "events_min_onset_s": 22.7328,
+      "events_onset_unparsable": 0,
+      "fs": 8.13802,
+      "duration_s": 333.373,
+      "pos_dim": 0,
+      "n_channels": 30,
+      "types": {
+        "NIRSCWAMPLITUDE": 30
+      }
+    },
+    {
+      "bids": "sub-21/nirs/sub-21_task-donation_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "xlsx"
+      ],
+      "source_files": 1,
+      "n_times_src": 2764,
+      "n_times_out": 2764,
+      "n_ch_src": 30,
+      "n_ch_out": 30,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 8.138020833332725,
+      "fs_out": 8.138020833332725,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 10,
+      "events_out": 10,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 2764,
+      "mne_n_ch": 30,
+      "notes": [
+        "one recording released as 1 files (d780, d850); channels merged, time from the first file",
+        "signal table without a probe layout: source/detector indices are the table channel numbers"
+      ],
+      "events_stats": {
+        "raw_rows": 10,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 10,
+      "events_tsv": 10,
+      "events_max_onset_s": 301.79328,
+      "events_min_onset_s": 28.8768,
+      "events_onset_unparsable": 0,
+      "fs": 8.13802,
+      "duration_s": 339.64,
+      "pos_dim": 0,
+      "n_channels": 30,
+      "types": {
+        "NIRSCWAMPLITUDE": 30
+      }
+    },
+    {
+      "bids": "sub-22/nirs/sub-22_task-donation_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "xlsx"
+      ],
+      "source_files": 1,
+      "n_times_src": 2698,
+      "n_times_out": 2698,
+      "n_ch_src": 30,
+      "n_ch_out": 30,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 8.138020833332725,
+      "fs_out": 8.138020833332725,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 10,
+      "events_out": 10,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 2698,
+      "mne_n_ch": 30,
+      "notes": [
+        "one recording released as 1 files (d780, d850); channels merged, time from the first file",
+        "signal table without a probe layout: source/detector indices are the table channel numbers"
+      ],
+      "events_stats": {
+        "raw_rows": 10,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 10,
+      "events_tsv": 10,
+      "events_max_onset_s": 294.78912,
+      "events_min_onset_s": 21.74976,
+      "events_onset_unparsable": 0,
+      "fs": 8.13802,
+      "duration_s": 331.53,
+      "pos_dim": 0,
+      "n_channels": 30,
+      "types": {
+        "NIRSCWAMPLITUDE": 30
+      }
+    },
+    {
+      "bids": "sub-23/nirs/sub-23_task-donation_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "xlsx"
+      ],
+      "source_files": 1,
+      "n_times_src": 2904,
+      "n_times_out": 2904,
+      "n_ch_src": 30,
+      "n_ch_out": 30,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 8.138020833332725,
+      "fs_out": 8.138020833332725,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 10,
+      "events_out": 10,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 2904,
+      "mne_n_ch": 30,
+      "notes": [
+        "one recording released as 1 files (d780, d850); channels merged, time from the first file",
+        "signal table without a probe layout: source/detector indices are the table channel numbers"
+      ],
+      "events_stats": {
+        "raw_rows": 10,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 10,
+      "events_tsv": 10,
+      "events_max_onset_s": 318.50496,
+      "events_min_onset_s": 45.83424,
+      "events_onset_unparsable": 0,
+      "fs": 8.13802,
+      "duration_s": 356.844,
+      "pos_dim": 0,
+      "n_channels": 30,
+      "types": {
+        "NIRSCWAMPLITUDE": 30
+      }
+    },
+    {
+      "bids": "sub-24/nirs/sub-24_task-donation_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "xlsx"
+      ],
+      "source_files": 1,
+      "n_times_src": 2671,
+      "n_times_out": 2671,
+      "n_ch_src": 30,
+      "n_ch_out": 30,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 8.138020833332725,
+      "fs_out": 8.138020833332725,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 10,
+      "events_out": 10,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 2671,
+      "mne_n_ch": 30,
+      "notes": [
+        "one recording released as 1 files (d780, d850); channels merged, time from the first file",
+        "signal table without a probe layout: source/detector indices are the table channel numbers"
+      ],
+      "events_stats": {
+        "raw_rows": 10,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 10,
+      "events_tsv": 10,
+      "events_max_onset_s": 290.85696,
+      "events_min_onset_s": 17.94048,
+      "events_onset_unparsable": 0,
+      "fs": 8.13802,
+      "duration_s": 328.212,
+      "pos_dim": 0,
+      "n_channels": 30,
+      "types": {
+        "NIRSCWAMPLITUDE": 30
+      }
+    },
+    {
+      "bids": "sub-25/nirs/sub-25_task-donation_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "xlsx"
+      ],
+      "source_files": 1,
+      "n_times_src": 2744,
+      "n_times_out": 2744,
+      "n_ch_src": 30,
+      "n_ch_out": 30,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 8.138020833332725,
+      "fs_out": 8.138020833332725,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 10,
+      "events_out": 10,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 2744,
+      "mne_n_ch": 30,
+      "notes": [
+        "one recording released as 1 files (d780, d850); channels merged, time from the first file",
+        "signal table without a probe layout: source/detector indices are the table channel numbers"
+      ],
+      "events_stats": {
+        "raw_rows": 10,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 10,
+      "events_tsv": 10,
+      "events_max_onset_s": 299.58144,
+      "events_min_onset_s": 26.54208,
+      "events_onset_unparsable": 0,
+      "fs": 8.13802,
+      "duration_s": 337.183,
+      "pos_dim": 0,
+      "n_channels": 30,
+      "types": {
+        "NIRSCWAMPLITUDE": 30
+      }
+    },
+    {
+      "bids": "sub-26/nirs/sub-26_task-donation_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "xlsx"
+      ],
+      "source_files": 1,
+      "n_times_src": 2668,
+      "n_times_out": 2668,
+      "n_ch_src": 30,
+      "n_ch_out": 30,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 8.138020833332725,
+      "fs_out": 8.138020833332725,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 10,
+      "events_out": 10,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 2668,
+      "mne_n_ch": 30,
+      "notes": [
+        "one recording released as 1 files (d780, d850); channels merged, time from the first file",
+        "signal table without a probe layout: source/detector indices are the table channel numbers"
+      ],
+      "events_stats": {
+        "raw_rows": 10,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 10,
+      "events_tsv": 10,
+      "events_max_onset_s": 289.62816,
+      "events_min_onset_s": 16.71168,
+      "events_onset_unparsable": 0,
+      "fs": 8.13802,
+      "duration_s": 327.844,
+      "pos_dim": 0,
+      "n_channels": 30,
+      "types": {
+        "NIRSCWAMPLITUDE": 30
+      }
+    },
+    {
+      "bids": "sub-27/nirs/sub-27_task-donation_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "xlsx"
+      ],
+      "source_files": 1,
+      "n_times_src": 2702,
+      "n_times_out": 2702,
+      "n_ch_src": 30,
+      "n_ch_out": 30,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 8.138020833332725,
+      "fs_out": 8.138020833332725,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 10,
+      "events_out": 10,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 2702,
+      "mne_n_ch": 30,
+      "notes": [
+        "one recording released as 1 files (d780, d850); channels merged, time from the first file",
+        "signal table without a probe layout: source/detector indices are the table channel numbers"
+      ],
+      "events_stats": {
+        "raw_rows": 10,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 10,
+      "events_tsv": 10,
+      "events_max_onset_s": 294.78912,
+      "events_min_onset_s": 21.62688,
+      "events_onset_unparsable": 0,
+      "fs": 8.13802,
+      "duration_s": 332.022,
+      "pos_dim": 0,
+      "n_channels": 30,
+      "types": {
+        "NIRSCWAMPLITUDE": 30
+      }
+    },
+    {
+      "bids": "sub-28/nirs/sub-28_task-donation_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "xlsx"
+      ],
+      "source_files": 1,
+      "n_times_src": 2695,
+      "n_times_out": 2695,
+      "n_ch_src": 30,
+      "n_ch_out": 30,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 8.138020833332725,
+      "fs_out": 8.138020833332725,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 10,
+      "events_out": 10,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 2695,
+      "mne_n_ch": 30,
+      "notes": [
+        "one recording released as 1 files (d780, d850); channels merged, time from the first file",
+        "signal table without a probe layout: source/detector indices are the table channel numbers"
+      ],
+      "events_stats": {
+        "raw_rows": 10,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 10,
+      "events_tsv": 10,
+      "events_max_onset_s": 293.56032,
+      "events_min_onset_s": 20.52096,
+      "events_onset_unparsable": 0,
+      "fs": 8.13802,
+      "duration_s": 331.162,
+      "pos_dim": 0,
+      "n_channels": 30,
+      "types": {
+        "NIRSCWAMPLITUDE": 30
+      }
+    },
+    {
+      "bids": "sub-29/nirs/sub-29_task-donation_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "xlsx"
+      ],
+      "source_files": 1,
+      "n_times_src": 2878,
+      "n_times_out": 2878,
+      "n_ch_src": 30,
+      "n_ch_out": 30,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 8.138020833332725,
+      "fs_out": 8.138020833332725,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 10,
+      "events_out": 10,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 2878,
+      "mne_n_ch": 30,
+      "notes": [
+        "one recording released as 1 files (d780, d850); channels merged, time from the first file",
+        "signal table without a probe layout: source/detector indices are the table channel numbers"
+      ],
+      "events_stats": {
+        "raw_rows": 10,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 10,
+      "events_tsv": 10,
+      "events_max_onset_s": 314.5728,
+      "events_min_onset_s": 41.53344,
+      "events_onset_unparsable": 0,
+      "fs": 8.13802,
+      "duration_s": 353.649,
+      "pos_dim": 0,
+      "n_channels": 30,
+      "types": {
+        "NIRSCWAMPLITUDE": 30
+      }
+    },
+    {
+      "bids": "sub-03/nirs/sub-03_task-donation_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "xlsx"
+      ],
+      "source_files": 1,
+      "n_times_src": 2665,
+      "n_times_out": 2665,
+      "n_ch_src": 30,
+      "n_ch_out": 30,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 8.138020833332725,
+      "fs_out": 8.138020833332725,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 10,
+      "events_out": 10,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 2665,
+      "mne_n_ch": 30,
+      "notes": [
+        "one recording released as 1 files (d780, d850); channels merged, time from the first file",
+        "signal table without a probe layout: source/detector indices are the table channel numbers"
+      ],
+      "events_stats": {
+        "raw_rows": 10,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 10,
+      "events_tsv": 10,
+      "events_max_onset_s": 289.62816,
+      "events_min_onset_s": 16.83456,
+      "events_onset_unparsable": 0,
+      "fs": 8.13802,
+      "duration_s": 327.475,
+      "pos_dim": 0,
+      "n_channels": 30,
+      "types": {
+        "NIRSCWAMPLITUDE": 30
+      }
+    },
+    {
+      "bids": "sub-30/nirs/sub-30_task-donation_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "xlsx"
+      ],
+      "source_files": 1,
+      "n_times_src": 2687,
+      "n_times_out": 2687,
+      "n_ch_src": 30,
+      "n_ch_out": 30,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 8.138020833332725,
+      "fs_out": 8.138020833332725,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 10,
+      "events_out": 10,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 2687,
+      "mne_n_ch": 30,
+      "notes": [
+        "one recording released as 1 files (d780, d850); channels merged, time from the first file",
+        "signal table without a probe layout: source/detector indices are the table channel numbers"
+      ],
+      "events_stats": {
+        "raw_rows": 10,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 10,
+      "events_tsv": 10,
+      "events_max_onset_s": 293.19168,
+      "events_min_onset_s": 20.15232,
+      "events_onset_unparsable": 0,
+      "fs": 8.13802,
+      "duration_s": 330.179,
+      "pos_dim": 0,
+      "n_channels": 30,
+      "types": {
+        "NIRSCWAMPLITUDE": 30
+      }
+    },
+    {
+      "bids": "sub-31/nirs/sub-31_task-donation_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "xlsx"
+      ],
+      "source_files": 1,
+      "n_times_src": 2677,
+      "n_times_out": 2677,
+      "n_ch_src": 30,
+      "n_ch_out": 30,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 8.138020833332725,
+      "fs_out": 8.138020833332725,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 10,
+      "events_out": 10,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 2677,
+      "mne_n_ch": 30,
+      "notes": [
+        "one recording released as 1 files (d780, d850); channels merged, time from the first file",
+        "signal table without a probe layout: source/detector indices are the table channel numbers"
+      ],
+      "events_stats": {
+        "raw_rows": 10,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 10,
+      "events_tsv": 10,
+      "events_max_onset_s": 291.10272,
+      "events_min_onset_s": 17.94048,
+      "events_onset_unparsable": 0,
+      "fs": 8.13802,
+      "duration_s": 328.95,
+      "pos_dim": 0,
+      "n_channels": 30,
+      "types": {
+        "NIRSCWAMPLITUDE": 30
+      }
+    },
+    {
+      "bids": "sub-32/nirs/sub-32_task-donation_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "xlsx"
+      ],
+      "source_files": 1,
+      "n_times_src": 2774,
+      "n_times_out": 2774,
+      "n_ch_src": 30,
+      "n_ch_out": 30,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 8.138020833332725,
+      "fs_out": 8.138020833332725,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 10,
+      "events_out": 10,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 2774,
+      "mne_n_ch": 30,
+      "notes": [
+        "one recording released as 1 files (d780, d850); channels merged, time from the first file",
+        "signal table without a probe layout: source/detector indices are the table channel numbers"
+      ],
+      "events_stats": {
+        "raw_rows": 10,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 10,
+      "events_tsv": 10,
+      "events_max_onset_s": 302.53056,
+      "events_min_onset_s": 29.4912,
+      "events_onset_unparsable": 0,
+      "fs": 8.13802,
+      "duration_s": 340.869,
+      "pos_dim": 0,
+      "n_channels": 30,
+      "types": {
+        "NIRSCWAMPLITUDE": 30
+      }
+    },
+    {
+      "bids": "sub-33/nirs/sub-33_task-donation_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "xlsx"
+      ],
+      "source_files": 1,
+      "n_times_src": 2833,
+      "n_times_out": 2833,
+      "n_ch_src": 30,
+      "n_ch_out": 30,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 8.138020833332725,
+      "fs_out": 8.138020833332725,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 10,
+      "events_out": 10,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 2833,
+      "mne_n_ch": 30,
+      "notes": [
+        "one recording released as 1 files (d780, d850); channels merged, time from the first file",
+        "signal table without a probe layout: source/detector indices are the table channel numbers"
+      ],
+      "events_stats": {
+        "raw_rows": 10,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 10,
+      "events_tsv": 10,
+      "events_max_onset_s": 307.07712,
+      "events_min_onset_s": 32.19456,
+      "events_onset_unparsable": 0,
+      "fs": 8.13802,
+      "duration_s": 348.119,
+      "pos_dim": 0,
+      "n_channels": 30,
+      "types": {
+        "NIRSCWAMPLITUDE": 30
+      }
+    },
+    {
+      "bids": "sub-34/nirs/sub-34_task-donation_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "xlsx"
+      ],
+      "source_files": 1,
+      "n_times_src": 2678,
+      "n_times_out": 2678,
+      "n_ch_src": 30,
+      "n_ch_out": 30,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 8.138020833332725,
+      "fs_out": 8.138020833332725,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 10,
+      "events_out": 10,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 2678,
+      "mne_n_ch": 30,
+      "notes": [
+        "one recording released as 1 files (d780, d850); channels merged, time from the first file",
+        "signal table without a probe layout: source/detector indices are the table channel numbers"
+      ],
+      "events_stats": {
+        "raw_rows": 10,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 10,
+      "events_tsv": 10,
+      "events_max_onset_s": 291.2256,
+      "events_min_onset_s": 18.06336,
+      "events_onset_unparsable": 0,
+      "fs": 8.13802,
+      "duration_s": 329.073,
+      "pos_dim": 0,
+      "n_channels": 30,
+      "types": {
+        "NIRSCWAMPLITUDE": 30
+      }
+    },
+    {
+      "bids": "sub-35/nirs/sub-35_task-donation_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "xlsx"
+      ],
+      "source_files": 1,
+      "n_times_src": 2772,
+      "n_times_out": 2772,
+      "n_ch_src": 30,
+      "n_ch_out": 30,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 8.138020833332725,
+      "fs_out": 8.138020833332725,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 10,
+      "events_out": 10,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 2772,
+      "mne_n_ch": 30,
+      "notes": [
+        "one recording released as 1 files (d780, d850); channels merged, time from the first file",
+        "signal table without a probe layout: source/detector indices are the table channel numbers"
+      ],
+      "events_stats": {
+        "raw_rows": 10,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 10,
+      "events_tsv": 10,
+      "events_max_onset_s": 302.8992,
+      "events_min_onset_s": 30.35136,
+      "events_onset_unparsable": 0,
+      "fs": 8.13802,
+      "duration_s": 340.623,
+      "pos_dim": 0,
+      "n_channels": 30,
+      "types": {
+        "NIRSCWAMPLITUDE": 30
+      }
+    },
+    {
+      "bids": "sub-36/nirs/sub-36_task-donation_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "xlsx"
+      ],
+      "source_files": 1,
+      "n_times_src": 2721,
+      "n_times_out": 2721,
+      "n_ch_src": 30,
+      "n_ch_out": 30,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 8.138020833332725,
+      "fs_out": 8.138020833332725,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 10,
+      "events_out": 10,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 2721,
+      "mne_n_ch": 30,
+      "notes": [
+        "one recording released as 1 files (d780, d850); channels merged, time from the first file",
+        "signal table without a probe layout: source/detector indices are the table channel numbers"
+      ],
+      "events_stats": {
+        "raw_rows": 10,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 10,
+      "events_tsv": 10,
+      "events_max_onset_s": 297.73824,
+      "events_min_onset_s": 24.69888,
+      "events_onset_unparsable": 0,
+      "fs": 8.13802,
+      "duration_s": 334.356,
+      "pos_dim": 0,
+      "n_channels": 30,
+      "types": {
+        "NIRSCWAMPLITUDE": 30
+      }
+    },
+    {
+      "bids": "sub-37/nirs/sub-37_task-donation_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "xlsx"
+      ],
+      "source_files": 1,
+      "n_times_src": 2730,
+      "n_times_out": 2730,
+      "n_ch_src": 30,
+      "n_ch_out": 30,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 8.138020833332725,
+      "fs_out": 8.138020833332725,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 10,
+      "events_out": 10,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 2730,
+      "mne_n_ch": 30,
+      "notes": [
+        "one recording released as 1 files (d780, d850); channels merged, time from the first file",
+        "signal table without a probe layout: source/detector indices are the table channel numbers"
+      ],
+      "events_stats": {
+        "raw_rows": 10,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 10,
+      "events_tsv": 10,
+      "events_max_onset_s": 297.73824,
+      "events_min_onset_s": 24.94464,
+      "events_onset_unparsable": 0,
+      "fs": 8.13802,
+      "duration_s": 335.462,
+      "pos_dim": 0,
+      "n_channels": 30,
+      "types": {
+        "NIRSCWAMPLITUDE": 30
+      }
+    },
+    {
+      "bids": "sub-38/nirs/sub-38_task-donation_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "xlsx"
+      ],
+      "source_files": 1,
+      "n_times_src": 2712,
+      "n_times_out": 2712,
+      "n_ch_src": 30,
+      "n_ch_out": 30,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 8.138020833332725,
+      "fs_out": 8.138020833332725,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 10,
+      "events_out": 10,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 2712,
+      "mne_n_ch": 30,
+      "notes": [
+        "one recording released as 1 files (d780, d850); channels merged, time from the first file",
+        "signal table without a probe layout: source/detector indices are the table channel numbers"
+      ],
+      "events_stats": {
+        "raw_rows": 10,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 10,
+      "events_tsv": 10,
+      "events_max_onset_s": 295.28064,
+      "events_min_onset_s": 22.1184,
+      "events_onset_unparsable": 0,
+      "fs": 8.13802,
+      "duration_s": 333.251,
+      "pos_dim": 0,
+      "n_channels": 30,
+      "types": {
+        "NIRSCWAMPLITUDE": 30
+      }
+    },
+    {
+      "bids": "sub-39/nirs/sub-39_task-donation_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "xlsx"
+      ],
+      "source_files": 1,
+      "n_times_src": 2806,
+      "n_times_out": 2806,
+      "n_ch_src": 30,
+      "n_ch_out": 30,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 8.138020833332725,
+      "fs_out": 8.138020833332725,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 10,
+      "events_out": 10,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 2806,
+      "mne_n_ch": 30,
+      "notes": [
+        "one recording released as 1 files (d780, d850); channels merged, time from the first file",
+        "signal table without a probe layout: source/detector indices are the table channel numbers"
+      ],
+      "events_stats": {
+        "raw_rows": 10,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 10,
+      "events_tsv": 10,
+      "events_max_onset_s": 306.46272,
+      "events_min_onset_s": 33.42336,
+      "events_onset_unparsable": 0,
+      "fs": 8.13802,
+      "duration_s": 344.801,
+      "pos_dim": 0,
+      "n_channels": 30,
+      "types": {
+        "NIRSCWAMPLITUDE": 30
+      }
+    },
+    {
+      "bids": "sub-04/nirs/sub-04_task-donation_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "xlsx"
+      ],
+      "source_files": 1,
+      "n_times_src": 3093,
+      "n_times_out": 3093,
+      "n_ch_src": 30,
+      "n_ch_out": 30,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 8.138020833332725,
+      "fs_out": 8.138020833332725,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 10,
+      "events_out": 10,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 3093,
+      "mne_n_ch": 30,
+      "notes": [
+        "one recording released as 1 files (d780, d850); channels merged, time from the first file",
+        "signal table without a probe layout: source/detector indices are the table channel numbers"
+      ],
+      "events_stats": {
+        "raw_rows": 10,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 10,
+      "events_tsv": 10,
+      "events_max_onset_s": 343.20384,
+      "events_min_onset_s": 70.16448,
+      "events_onset_unparsable": 0,
+      "fs": 8.13802,
+      "duration_s": 380.068,
+      "pos_dim": 0,
+      "n_channels": 30,
+      "types": {
+        "NIRSCWAMPLITUDE": 30
+      }
+    },
+    {
+      "bids": "sub-40/nirs/sub-40_task-donation_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "xlsx"
+      ],
+      "source_files": 1,
+      "n_times_src": 2723,
+      "n_times_out": 2723,
+      "n_ch_src": 30,
+      "n_ch_out": 30,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 8.138020833332725,
+      "fs_out": 8.138020833332725,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 10,
+      "events_out": 10,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 2723,
+      "mne_n_ch": 30,
+      "notes": [
+        "one recording released as 1 files (d780, d850); channels merged, time from the first file",
+        "signal table without a probe layout: source/detector indices are the table channel numbers"
+      ],
+      "events_stats": {
+        "raw_rows": 10,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 10,
+      "events_tsv": 10,
+      "events_max_onset_s": 297.3696,
+      "events_min_onset_s": 24.33024,
+      "events_onset_unparsable": 0,
+      "fs": 8.13802,
+      "duration_s": 334.602,
+      "pos_dim": 0,
+      "n_channels": 30,
+      "types": {
+        "NIRSCWAMPLITUDE": 30
+      }
+    },
+    {
+      "bids": "sub-41/nirs/sub-41_task-donation_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "xlsx"
+      ],
+      "source_files": 1,
+      "n_times_src": 2754,
+      "n_times_out": 2754,
+      "n_ch_src": 30,
+      "n_ch_out": 30,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 8.138020833332725,
+      "fs_out": 8.138020833332725,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 10,
+      "events_out": 10,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 2754,
+      "mne_n_ch": 30,
+      "notes": [
+        "one recording released as 1 files (d780, d850); channels merged, time from the first file",
+        "signal table without a probe layout: source/detector indices are the table channel numbers"
+      ],
+      "events_stats": {
+        "raw_rows": 10,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 10,
+      "events_tsv": 10,
+      "events_max_onset_s": 300.07296,
+      "events_min_onset_s": 27.40224,
+      "events_onset_unparsable": 0,
+      "fs": 8.13802,
+      "duration_s": 338.412,
+      "pos_dim": 0,
+      "n_channels": 30,
+      "types": {
+        "NIRSCWAMPLITUDE": 30
+      }
+    },
+    {
+      "bids": "sub-42/nirs/sub-42_task-donation_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "xlsx"
+      ],
+      "source_files": 1,
+      "n_times_src": 3086,
+      "n_times_out": 3086,
+      "n_ch_src": 30,
+      "n_ch_out": 30,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 8.138020833332725,
+      "fs_out": 8.138020833332725,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 10,
+      "events_out": 10,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 3086,
+      "mne_n_ch": 30,
+      "notes": [
+        "one recording released as 1 files (d780, d850); channels merged, time from the first file",
+        "signal table without a probe layout: source/detector indices are the table channel numbers"
+      ],
+      "events_stats": {
+        "raw_rows": 10,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 10,
+      "events_tsv": 10,
+      "events_max_onset_s": 340.86912,
+      "events_min_onset_s": 67.82976,
+      "events_onset_unparsable": 0,
+      "fs": 8.13802,
+      "duration_s": 379.208,
+      "pos_dim": 0,
+      "n_channels": 30,
+      "types": {
+        "NIRSCWAMPLITUDE": 30
+      }
+    },
+    {
+      "bids": "sub-43/nirs/sub-43_task-donation_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "xlsx"
+      ],
+      "source_files": 1,
+      "n_times_src": 2883,
+      "n_times_out": 2883,
+      "n_ch_src": 30,
+      "n_ch_out": 30,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 8.138020833332725,
+      "fs_out": 8.138020833332725,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 10,
+      "events_out": 10,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 2883,
+      "mne_n_ch": 30,
+      "notes": [
+        "one recording released as 1 files (d780, d850); channels merged, time from the first file",
+        "signal table without a probe layout: source/detector indices are the table channel numbers"
+      ],
+      "events_stats": {
+        "raw_rows": 10,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 10,
+      "events_tsv": 10,
+      "events_max_onset_s": 316.66176,
+      "events_min_onset_s": 43.49952,
+      "events_onset_unparsable": 0,
+      "fs": 8.13802,
+      "duration_s": 354.263,
+      "pos_dim": 0,
+      "n_channels": 30,
+      "types": {
+        "NIRSCWAMPLITUDE": 30
+      }
+    },
+    {
+      "bids": "sub-44/nirs/sub-44_task-donation_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "xlsx"
+      ],
+      "source_files": 1,
+      "n_times_src": 2664,
+      "n_times_out": 2664,
+      "n_ch_src": 30,
+      "n_ch_out": 30,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 8.138020833332725,
+      "fs_out": 8.138020833332725,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 10,
+      "events_out": 10,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 2664,
+      "mne_n_ch": 30,
+      "notes": [
+        "one recording released as 1 files (d780, d850); channels merged, time from the first file",
+        "signal table without a probe layout: source/detector indices are the table channel numbers"
+      ],
+      "events_stats": {
+        "raw_rows": 10,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 10,
+      "events_tsv": 10,
+      "events_max_onset_s": 289.50528,
+      "events_min_onset_s": 16.71168,
+      "events_onset_unparsable": 0,
+      "fs": 8.13802,
+      "duration_s": 327.352,
+      "pos_dim": 0,
+      "n_channels": 30,
+      "types": {
+        "NIRSCWAMPLITUDE": 30
+      }
+    },
+    {
+      "bids": "sub-45/nirs/sub-45_task-donation_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "xlsx"
+      ],
+      "source_files": 1,
+      "n_times_src": 2728,
+      "n_times_out": 2728,
+      "n_ch_src": 30,
+      "n_ch_out": 30,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 8.138020833332725,
+      "fs_out": 8.138020833332725,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 10,
+      "events_out": 10,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 2728,
+      "mne_n_ch": 30,
+      "notes": [
+        "one recording released as 1 files (d780, d850); channels merged, time from the first file",
+        "signal table without a probe layout: source/detector indices are the table channel numbers"
+      ],
+      "events_stats": {
+        "raw_rows": 10,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 10,
+      "events_tsv": 10,
+      "events_max_onset_s": 297.61536,
+      "events_min_onset_s": 24.69888,
+      "events_onset_unparsable": 0,
+      "fs": 8.13802,
+      "duration_s": 335.217,
+      "pos_dim": 0,
+      "n_channels": 30,
+      "types": {
+        "NIRSCWAMPLITUDE": 30
+      }
+    },
+    {
+      "bids": "sub-46/nirs/sub-46_task-donation_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "xlsx"
+      ],
+      "source_files": 1,
+      "n_times_src": 2873,
+      "n_times_out": 2873,
+      "n_ch_src": 30,
+      "n_ch_out": 30,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 8.138020833332725,
+      "fs_out": 8.138020833332725,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 10,
+      "events_out": 10,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 2873,
+      "mne_n_ch": 30,
+      "notes": [
+        "one recording released as 1 files (d780, d850); channels merged, time from the first file",
+        "signal table without a probe layout: source/detector indices are the table channel numbers"
+      ],
+      "events_stats": {
+        "raw_rows": 10,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 10,
+      "events_tsv": 10,
+      "events_max_onset_s": 295.03488,
+      "events_min_onset_s": 21.87264,
+      "events_onset_unparsable": 0,
+      "fs": 8.13802,
+      "duration_s": 353.034,
+      "pos_dim": 0,
+      "n_channels": 30,
+      "types": {
+        "NIRSCWAMPLITUDE": 30
+      }
+    },
+    {
+      "bids": "sub-47/nirs/sub-47_task-donation_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "xlsx"
+      ],
+      "source_files": 1,
+      "n_times_src": 2675,
+      "n_times_out": 2675,
+      "n_ch_src": 30,
+      "n_ch_out": 30,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 8.138020833332725,
+      "fs_out": 8.138020833332725,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 10,
+      "events_out": 10,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 2675,
+      "mne_n_ch": 30,
+      "notes": [
+        "one recording released as 1 files (d780, d850); channels merged, time from the first file",
+        "signal table without a probe layout: source/detector indices are the table channel numbers"
+      ],
+      "events_stats": {
+        "raw_rows": 10,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 10,
+      "events_tsv": 10,
+      "events_max_onset_s": 291.2256,
+      "events_min_onset_s": 18.18624,
+      "events_onset_unparsable": 0,
+      "fs": 8.13802,
+      "duration_s": 328.704,
+      "pos_dim": 0,
+      "n_channels": 30,
+      "types": {
+        "NIRSCWAMPLITUDE": 30
+      }
+    },
+    {
+      "bids": "sub-48/nirs/sub-48_task-donation_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "xlsx"
+      ],
+      "source_files": 1,
+      "n_times_src": 2671,
+      "n_times_out": 2671,
+      "n_ch_src": 30,
+      "n_ch_out": 30,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 8.138020833332725,
+      "fs_out": 8.138020833332725,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 10,
+      "events_out": 10,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 2671,
+      "mne_n_ch": 30,
+      "notes": [
+        "one recording released as 1 files (d780, d850); channels merged, time from the first file",
+        "signal table without a probe layout: source/detector indices are the table channel numbers"
+      ],
+      "events_stats": {
+        "raw_rows": 10,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 10,
+      "events_tsv": 10,
+      "events_max_onset_s": 289.50528,
+      "events_min_onset_s": 16.46592,
+      "events_onset_unparsable": 0,
+      "fs": 8.13802,
+      "duration_s": 328.212,
+      "pos_dim": 0,
+      "n_channels": 30,
+      "types": {
+        "NIRSCWAMPLITUDE": 30
+      }
+    },
+    {
+      "bids": "sub-49/nirs/sub-49_task-donation_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "xlsx"
+      ],
+      "source_files": 1,
+      "n_times_src": 2669,
+      "n_times_out": 2669,
+      "n_ch_src": 30,
+      "n_ch_out": 30,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 8.138020833332725,
+      "fs_out": 8.138020833332725,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 10,
+      "events_out": 10,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 2669,
+      "mne_n_ch": 30,
+      "notes": [
+        "one recording released as 1 files (d780, d850); channels merged, time from the first file",
+        "signal table without a probe layout: source/detector indices are the table channel numbers"
+      ],
+      "events_stats": {
+        "raw_rows": 10,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 10,
+      "events_tsv": 10,
+      "events_max_onset_s": 290.11968,
+      "events_min_onset_s": 17.08032,
+      "events_onset_unparsable": 0,
+      "fs": 8.13802,
+      "duration_s": 327.967,
+      "pos_dim": 0,
+      "n_channels": 30,
+      "types": {
+        "NIRSCWAMPLITUDE": 30
+      }
+    },
+    {
+      "bids": "sub-05/nirs/sub-05_task-donation_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "xlsx"
+      ],
+      "source_files": 1,
+      "n_times_src": 2869,
+      "n_times_out": 2869,
+      "n_ch_src": 30,
+      "n_ch_out": 30,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 8.138020833332725,
+      "fs_out": 8.138020833332725,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 10,
+      "events_out": 10,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 2869,
+      "mne_n_ch": 30,
+      "notes": [
+        "one recording released as 1 files (d780, d850); channels merged, time from the first file",
+        "signal table without a probe layout: source/detector indices are the table channel numbers"
+      ],
+      "events_stats": {
+        "raw_rows": 10,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 10,
+      "events_tsv": 10,
+      "events_max_onset_s": 315.1872,
+      "events_min_onset_s": 42.14784,
+      "events_onset_unparsable": 0,
+      "fs": 8.13802,
+      "duration_s": 352.543,
+      "pos_dim": 0,
+      "n_channels": 30,
+      "types": {
+        "NIRSCWAMPLITUDE": 30
+      }
+    },
+    {
+      "bids": "sub-50/nirs/sub-50_task-donation_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "xlsx"
+      ],
+      "source_files": 1,
+      "n_times_src": 2742,
+      "n_times_out": 2742,
+      "n_ch_src": 30,
+      "n_ch_out": 30,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 8.138020833332725,
+      "fs_out": 8.138020833332725,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 10,
+      "events_out": 10,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 2742,
+      "mne_n_ch": 30,
+      "notes": [
+        "one recording released as 1 files (d780, d850); channels merged, time from the first file",
+        "signal table without a probe layout: source/detector indices are the table channel numbers"
+      ],
+      "events_stats": {
+        "raw_rows": 10,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 10,
+      "events_tsv": 10,
+      "events_max_onset_s": 298.96704,
+      "events_min_onset_s": 26.29632,
+      "events_onset_unparsable": 0,
+      "fs": 8.13802,
+      "duration_s": 336.937,
+      "pos_dim": 0,
+      "n_channels": 30,
+      "types": {
+        "NIRSCWAMPLITUDE": 30
+      }
+    },
+    {
+      "bids": "sub-51/nirs/sub-51_task-donation_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "xlsx"
+      ],
+      "source_files": 1,
+      "n_times_src": 2691,
+      "n_times_out": 2691,
+      "n_ch_src": 30,
+      "n_ch_out": 30,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 8.138020833332725,
+      "fs_out": 8.138020833332725,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 10,
+      "events_out": 10,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 2691,
+      "mne_n_ch": 30,
+      "notes": [
+        "one recording released as 1 files (d780, d850); channels merged, time from the first file",
+        "signal table without a probe layout: source/detector indices are the table channel numbers"
+      ],
+      "events_stats": {
+        "raw_rows": 10,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 10,
+      "events_tsv": 10,
+      "events_max_onset_s": 293.19168,
+      "events_min_onset_s": 20.39808,
+      "events_onset_unparsable": 0,
+      "fs": 8.13802,
+      "duration_s": 330.67,
+      "pos_dim": 0,
+      "n_channels": 30,
+      "types": {
+        "NIRSCWAMPLITUDE": 30
+      }
+    },
+    {
+      "bids": "sub-52/nirs/sub-52_task-donation_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "xlsx"
+      ],
+      "source_files": 1,
+      "n_times_src": 2817,
+      "n_times_out": 2817,
+      "n_ch_src": 30,
+      "n_ch_out": 30,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 8.138020833332725,
+      "fs_out": 8.138020833332725,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 10,
+      "events_out": 10,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 2817,
+      "mne_n_ch": 30,
+      "notes": [
+        "one recording released as 1 files (d780, d850); channels merged, time from the first file",
+        "signal table without a probe layout: source/detector indices are the table channel numbers"
+      ],
+      "events_stats": {
+        "raw_rows": 10,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 10,
+      "events_tsv": 10,
+      "events_max_onset_s": 308.4288,
+      "events_min_onset_s": 35.38944,
+      "events_onset_unparsable": 0,
+      "fs": 8.13802,
+      "duration_s": 346.153,
+      "pos_dim": 0,
+      "n_channels": 30,
+      "types": {
+        "NIRSCWAMPLITUDE": 30
+      }
+    },
+    {
+      "bids": "sub-53/nirs/sub-53_task-donation_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "xlsx"
+      ],
+      "source_files": 1,
+      "n_times_src": 2701,
+      "n_times_out": 2701,
+      "n_ch_src": 30,
+      "n_ch_out": 30,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 8.138020833332725,
+      "fs_out": 8.138020833332725,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 10,
+      "events_out": 10,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 2701,
+      "mne_n_ch": 30,
+      "notes": [
+        "one recording released as 1 files (d780, d850); channels merged, time from the first file",
+        "signal table without a probe layout: source/detector indices are the table channel numbers"
+      ],
+      "events_stats": {
+        "raw_rows": 10,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 10,
+      "events_tsv": 10,
+      "events_max_onset_s": 294.17472,
+      "events_min_onset_s": 21.01248,
+      "events_onset_unparsable": 0,
+      "fs": 8.13802,
+      "duration_s": 331.899,
+      "pos_dim": 0,
+      "n_channels": 30,
+      "types": {
+        "NIRSCWAMPLITUDE": 30
+      }
+    },
+    {
+      "bids": "sub-54/nirs/sub-54_task-donation_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "xlsx"
+      ],
+      "source_files": 1,
+      "n_times_src": 2770,
+      "n_times_out": 2770,
+      "n_ch_src": 30,
+      "n_ch_out": 30,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 8.138020833332725,
+      "fs_out": 8.138020833332725,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 10,
+      "events_out": 10,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 2770,
+      "mne_n_ch": 30,
+      "notes": [
+        "one recording released as 1 files (d780, d850); channels merged, time from the first file",
+        "signal table without a probe layout: source/detector indices are the table channel numbers"
+      ],
+      "events_stats": {
+        "raw_rows": 10,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 10,
+      "events_tsv": 10,
+      "events_max_onset_s": 303.63648,
+      "events_min_onset_s": 30.59712,
+      "events_onset_unparsable": 0,
+      "fs": 8.13802,
+      "duration_s": 340.378,
+      "pos_dim": 0,
+      "n_channels": 30,
+      "types": {
+        "NIRSCWAMPLITUDE": 30
+      }
+    },
+    {
+      "bids": "sub-55/nirs/sub-55_task-donation_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "xlsx"
+      ],
+      "source_files": 1,
+      "n_times_src": 3011,
+      "n_times_out": 3011,
+      "n_ch_src": 30,
+      "n_ch_out": 30,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 8.138020833332725,
+      "fs_out": 8.138020833332725,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 10,
+      "events_out": 10,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 3011,
+      "mne_n_ch": 30,
+      "notes": [
+        "one recording released as 1 files (d780, d850); channels merged, time from the first file",
+        "signal table without a probe layout: source/detector indices are the table channel numbers"
+      ],
+      "events_stats": {
+        "raw_rows": 10,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 10,
+      "events_tsv": 10,
+      "events_max_onset_s": 331.776,
+      "events_min_onset_s": 57.26208,
+      "events_onset_unparsable": 0,
+      "fs": 8.13802,
+      "duration_s": 369.992,
+      "pos_dim": 0,
+      "n_channels": 30,
+      "types": {
+        "NIRSCWAMPLITUDE": 30
+      }
+    },
+    {
+      "bids": "sub-56/nirs/sub-56_task-donation_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "xlsx"
+      ],
+      "source_files": 1,
+      "n_times_src": 2748,
+      "n_times_out": 2748,
+      "n_ch_src": 30,
+      "n_ch_out": 30,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 8.138020833332725,
+      "fs_out": 8.138020833332725,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 10,
+      "events_out": 10,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 2748,
+      "mne_n_ch": 30,
+      "notes": [
+        "one recording released as 1 files (d780, d850); channels merged, time from the first file",
+        "signal table without a probe layout: source/detector indices are the table channel numbers"
+      ],
+      "events_stats": {
+        "raw_rows": 10,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 10,
+      "events_tsv": 10,
+      "events_max_onset_s": 300.07296,
+      "events_min_onset_s": 26.91072,
+      "events_onset_unparsable": 0,
+      "fs": 8.13802,
+      "duration_s": 337.674,
+      "pos_dim": 0,
+      "n_channels": 30,
+      "types": {
+        "NIRSCWAMPLITUDE": 30
+      }
+    },
+    {
+      "bids": "sub-57/nirs/sub-57_task-donation_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "xlsx"
+      ],
+      "source_files": 1,
+      "n_times_src": 2826,
+      "n_times_out": 2826,
+      "n_ch_src": 30,
+      "n_ch_out": 30,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 8.138020833332725,
+      "fs_out": 8.138020833332725,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 10,
+      "events_out": 10,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 2826,
+      "mne_n_ch": 30,
+      "notes": [
+        "one recording released as 1 files (d780, d850); channels merged, time from the first file",
+        "signal table without a probe layout: source/detector indices are the table channel numbers"
+      ],
+      "events_stats": {
+        "raw_rows": 10,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 10,
+      "events_tsv": 10,
+      "events_max_onset_s": 309.41184,
+      "events_min_onset_s": 36.2496,
+      "events_onset_unparsable": 0,
+      "fs": 8.13802,
+      "duration_s": 347.259,
+      "pos_dim": 0,
+      "n_channels": 30,
+      "types": {
+        "NIRSCWAMPLITUDE": 30
+      }
+    },
+    {
+      "bids": "sub-58/nirs/sub-58_task-donation_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "xlsx"
+      ],
+      "source_files": 1,
+      "n_times_src": 2742,
+      "n_times_out": 2742,
+      "n_ch_src": 30,
+      "n_ch_out": 30,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 8.138020833332725,
+      "fs_out": 8.138020833332725,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 10,
+      "events_out": 10,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 2742,
+      "mne_n_ch": 30,
+      "notes": [
+        "one recording released as 1 files (d780, d850); channels merged, time from the first file",
+        "signal table without a probe layout: source/detector indices are the table channel numbers"
+      ],
+      "events_stats": {
+        "raw_rows": 10,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 10,
+      "events_tsv": 10,
+      "events_max_onset_s": 299.08992,
+      "events_min_onset_s": 26.05056,
+      "events_onset_unparsable": 0,
+      "fs": 8.13802,
+      "duration_s": 336.937,
+      "pos_dim": 0,
+      "n_channels": 30,
+      "types": {
+        "NIRSCWAMPLITUDE": 30
+      }
+    },
+    {
+      "bids": "sub-59/nirs/sub-59_task-donation_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "xlsx"
+      ],
+      "source_files": 1,
+      "n_times_src": 2704,
+      "n_times_out": 2704,
+      "n_ch_src": 30,
+      "n_ch_out": 30,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 8.138020833332725,
+      "fs_out": 8.138020833332725,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 10,
+      "events_out": 10,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 2704,
+      "mne_n_ch": 30,
+      "notes": [
+        "one recording released as 1 files (d780, d850); channels merged, time from the first file",
+        "signal table without a probe layout: source/detector indices are the table channel numbers"
+      ],
+      "events_stats": {
+        "raw_rows": 10,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 10,
+      "events_tsv": 10,
+      "events_max_onset_s": 294.66624,
+      "events_min_onset_s": 21.504,
+      "events_onset_unparsable": 0,
+      "fs": 8.13802,
+      "duration_s": 332.268,
+      "pos_dim": 0,
+      "n_channels": 30,
+      "types": {
+        "NIRSCWAMPLITUDE": 30
+      }
+    },
+    {
+      "bids": "sub-06/nirs/sub-06_task-donation_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "xlsx"
+      ],
+      "source_files": 1,
+      "n_times_src": 2681,
+      "n_times_out": 2681,
+      "n_ch_src": 30,
+      "n_ch_out": 30,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 8.138020833332725,
+      "fs_out": 8.138020833332725,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 10,
+      "events_out": 10,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 2681,
+      "mne_n_ch": 30,
+      "notes": [
+        "one recording released as 1 files (d780, d850); channels merged, time from the first file",
+        "signal table without a probe layout: source/detector indices are the table channel numbers"
+      ],
+      "events_stats": {
+        "raw_rows": 10,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 10,
+      "events_tsv": 10,
+      "events_max_onset_s": 291.84,
+      "events_min_onset_s": 19.0464,
+      "events_onset_unparsable": 0,
+      "fs": 8.13802,
+      "duration_s": 329.441,
+      "pos_dim": 0,
+      "n_channels": 30,
+      "types": {
+        "NIRSCWAMPLITUDE": 30
+      }
+    },
+    {
+      "bids": "sub-60/nirs/sub-60_task-donation_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "xlsx"
+      ],
+      "source_files": 1,
+      "n_times_src": 2837,
+      "n_times_out": 2837,
+      "n_ch_src": 30,
+      "n_ch_out": 30,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 8.138020833332725,
+      "fs_out": 8.138020833332725,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 10,
+      "events_out": 10,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 2837,
+      "mne_n_ch": 30,
+      "notes": [
+        "one recording released as 1 files (d780, d850); channels merged, time from the first file",
+        "signal table without a probe layout: source/detector indices are the table channel numbers"
+      ],
+      "events_stats": {
+        "raw_rows": 10,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 10,
+      "events_tsv": 10,
+      "events_max_onset_s": 311.86944,
+      "events_min_onset_s": 38.7072,
+      "events_onset_unparsable": 0,
+      "fs": 8.13802,
+      "duration_s": 348.611,
+      "pos_dim": 0,
+      "n_channels": 30,
+      "types": {
+        "NIRSCWAMPLITUDE": 30
+      }
+    },
+    {
+      "bids": "sub-61/nirs/sub-61_task-donation_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "xlsx"
+      ],
+      "source_files": 1,
+      "n_times_src": 2790,
+      "n_times_out": 2790,
+      "n_ch_src": 30,
+      "n_ch_out": 30,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 8.138020833332725,
+      "fs_out": 8.138020833332725,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 10,
+      "events_out": 10,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 2790,
+      "mne_n_ch": 30,
+      "notes": [
+        "one recording released as 1 files (d780, d850); channels merged, time from the first file",
+        "signal table without a probe layout: source/detector indices are the table channel numbers"
+      ],
+      "events_stats": {
+        "raw_rows": 10,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 10,
+      "events_tsv": 10,
+      "events_max_onset_s": 305.23392,
+      "events_min_onset_s": 32.31744,
+      "events_onset_unparsable": 0,
+      "fs": 8.13802,
+      "duration_s": 342.835,
+      "pos_dim": 0,
+      "n_channels": 30,
+      "types": {
+        "NIRSCWAMPLITUDE": 30
+      }
+    },
+    {
+      "bids": "sub-62/nirs/sub-62_task-donation_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "xlsx"
+      ],
+      "source_files": 1,
+      "n_times_src": 2689,
+      "n_times_out": 2689,
+      "n_ch_src": 30,
+      "n_ch_out": 30,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 8.138020833332725,
+      "fs_out": 8.138020833332725,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 10,
+      "events_out": 10,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 2689,
+      "mne_n_ch": 30,
+      "notes": [
+        "one recording released as 1 files (d780, d850); channels merged, time from the first file",
+        "signal table without a probe layout: source/detector indices are the table channel numbers"
+      ],
+      "events_stats": {
+        "raw_rows": 10,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 10,
+      "events_tsv": 10,
+      "events_max_onset_s": 293.31456,
+      "events_min_onset_s": 19.90656,
+      "events_onset_unparsable": 0,
+      "fs": 8.13802,
+      "duration_s": 330.424,
+      "pos_dim": 0,
+      "n_channels": 30,
+      "types": {
+        "NIRSCWAMPLITUDE": 30
+      }
+    },
+    {
+      "bids": "sub-63/nirs/sub-63_task-donation_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "xlsx"
+      ],
+      "source_files": 1,
+      "n_times_src": 2797,
+      "n_times_out": 2797,
+      "n_ch_src": 30,
+      "n_ch_out": 30,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 8.138020833332725,
+      "fs_out": 8.138020833332725,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 10,
+      "events_out": 10,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 2797,
+      "mne_n_ch": 30,
+      "notes": [
+        "one recording released as 1 files (d780, d850); channels merged, time from the first file",
+        "signal table without a probe layout: source/detector indices are the table channel numbers"
+      ],
+      "events_stats": {
+        "raw_rows": 10,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 10,
+      "events_tsv": 10,
+      "events_max_onset_s": 301.056,
+      "events_min_onset_s": 27.89376,
+      "events_onset_unparsable": 0,
+      "fs": 8.13802,
+      "duration_s": 343.695,
+      "pos_dim": 0,
+      "n_channels": 30,
+      "types": {
+        "NIRSCWAMPLITUDE": 30
+      }
+    },
+    {
+      "bids": "sub-64/nirs/sub-64_task-donation_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "xlsx"
+      ],
+      "source_files": 1,
+      "n_times_src": 2681,
+      "n_times_out": 2681,
+      "n_ch_src": 30,
+      "n_ch_out": 30,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 8.138020833332725,
+      "fs_out": 8.138020833332725,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 10,
+      "events_out": 10,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 2681,
+      "mne_n_ch": 30,
+      "notes": [
+        "one recording released as 1 files (d780, d850); channels merged, time from the first file",
+        "signal table without a probe layout: source/detector indices are the table channel numbers"
+      ],
+      "events_stats": {
+        "raw_rows": 10,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 10,
+      "events_tsv": 10,
+      "events_max_onset_s": 291.96288,
+      "events_min_onset_s": 18.92352,
+      "events_onset_unparsable": 0,
+      "fs": 8.13802,
+      "duration_s": 329.441,
+      "pos_dim": 0,
+      "n_channels": 30,
+      "types": {
+        "NIRSCWAMPLITUDE": 30
+      }
+    },
+    {
+      "bids": "sub-07/nirs/sub-07_task-donation_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "xlsx"
+      ],
+      "source_files": 1,
+      "n_times_src": 2710,
+      "n_times_out": 2710,
+      "n_ch_src": 30,
+      "n_ch_out": 30,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 8.138020833332725,
+      "fs_out": 8.138020833332725,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 10,
+      "events_out": 10,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 2710,
+      "mne_n_ch": 30,
+      "notes": [
+        "one recording released as 1 files (d780, d850); channels merged, time from the first file",
+        "signal table without a probe layout: source/detector indices are the table channel numbers"
+      ],
+      "events_stats": {
+        "raw_rows": 10,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 10,
+      "events_tsv": 10,
+      "events_max_onset_s": 294.912,
+      "events_min_onset_s": 20.15232,
+      "events_onset_unparsable": 0,
+      "fs": 8.13802,
+      "duration_s": 333.005,
+      "pos_dim": 0,
+      "n_channels": 30,
+      "types": {
+        "NIRSCWAMPLITUDE": 30
+      }
+    },
+    {
+      "bids": "sub-08/nirs/sub-08_task-donation_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "xlsx"
+      ],
+      "source_files": 1,
+      "n_times_src": 2782,
+      "n_times_out": 2782,
+      "n_ch_src": 30,
+      "n_ch_out": 30,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 8.138020833332725,
+      "fs_out": 8.138020833332725,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 10,
+      "events_out": 10,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 2782,
+      "mne_n_ch": 30,
+      "notes": [
+        "one recording released as 1 files (d780, d850); channels merged, time from the first file",
+        "signal table without a probe layout: source/detector indices are the table channel numbers"
+      ],
+      "events_stats": {
+        "raw_rows": 10,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 10,
+      "events_tsv": 10,
+      "events_max_onset_s": 304.86528,
+      "events_min_onset_s": 31.82592,
+      "events_onset_unparsable": 0,
+      "fs": 8.13802,
+      "duration_s": 341.852,
+      "pos_dim": 0,
+      "n_channels": 30,
+      "types": {
+        "NIRSCWAMPLITUDE": 30
+      }
+    },
+    {
+      "bids": "sub-09/nirs/sub-09_task-donation_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "xlsx"
+      ],
+      "source_files": 1,
+      "n_times_src": 2687,
+      "n_times_out": 2687,
+      "n_ch_src": 30,
+      "n_ch_out": 30,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 8.138020833332725,
+      "fs_out": 8.138020833332725,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 10,
+      "events_out": 10,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 2687,
+      "mne_n_ch": 30,
+      "notes": [
+        "one recording released as 1 files (d780, d850); channels merged, time from the first file",
+        "signal table without a probe layout: source/detector indices are the table channel numbers"
+      ],
+      "events_stats": {
+        "raw_rows": 10,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 10,
+      "events_tsv": 10,
+      "events_max_onset_s": 293.31456,
+      "events_min_onset_s": 20.2752,
+      "events_onset_unparsable": 0,
+      "fs": 8.13802,
+      "duration_s": 330.179,
+      "pos_dim": 0,
+      "n_channels": 30,
+      "types": {
+        "NIRSCWAMPLITUDE": 30
+      }
+    }
+  ],
+  "errors": [],
+  "subject_rules": {
+    "regex": 64
+  },
+  "subjects": 64,
+  "subjects_census": "64",
+  "subjects_expected": null,
+  "hours": 6.025,
+  "n_ok": 64,
+  "n_fail": 0,
+  "n_source_unusable": 0,
+  "allow_failures": false,
+  "rt_all": true,
+  "seconds": 34.8
+}

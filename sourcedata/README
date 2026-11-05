@@ -1,0 +1,23 @@
+# sourcedata of this private NEMAR copy
+
+## figshare_7223389/: the original release, exactly as downloaded
+
+- Source: figshare figshare_collection:7223389, DOI https://doi.org/10.1371/journal.pone.0303144, URL unknown
+- Title (repository metadata): Charitable crowdfunding donation-intention estimation depending on emotional project images using fNIRS-based functional connectivity Charitable crowdfunding donation-intention estimation depending on
+- Retrieved: 2026-11-03T23:46:41Z by the fNIRS census downloader (files fetched from the repository API; the repository checksum of each file was checked at download where the repository publishes one).
+- Licence stated by the source: unknown (unknown); see LICENCE-source.txt.
+- Files: 9 of 9 original files (71,078,526 of 71,078,526 bytes), same relative paths as released. Archives are kept as released (not unpacked).
+- Checksums: figshare_7223389/MANIFEST.tsv lists path, bytes, sha256 and md5 of every included file and the repository checksum (match / n/a when the repository publishes none). Repository checksum checks: {"repo_checksum_md5_match": 9}.
+- Download receipts of our downloader (DONE, receipt.json, *.verified checksum files: 11 files) are not part of the release and are not included.
+
+## Privacy screen of the original files
+
+Every original file was screened (archives and office files member by member, HDF5/SNIRF and MAT strings, EDF headers, text). A file is left out when it holds a direct identifier: an e-mail address outside documentation files, a phone number, an identifier label (medical-record number, birth-date or patient-name labels), a filled person-name header field, a participant code that the BIDS conversion replaced by a pseudonym, an EDF patient field with a name or birth date, a camera photograph, or audio/video. Matched text is never recorded.
+- Left out: 0 files (0 bytes); reasons (files): none. List: figshare_7223389/EXCLUDED.tsv.
+- Dates and times: 1 included files contain date strings (acquisition dates/times as released by the authors). They are kept unchanged in sourcedata; the BIDS files of this copy carry no recording dates.
+- The BIDS validator does not read sourcedata/.
+
+## paper/
+
+- 10.1371_journal.pone.0303144.pdf: Charitable crowdfunding donation-intention estimation depending on emotional project images using fNIRS-based functional connectivity (https://doi.org/10.1371/journal.pone.0303144), publishedVersion (PMC), licence CC-BY; licence statement and source in paper/LICENSE.txt.
+

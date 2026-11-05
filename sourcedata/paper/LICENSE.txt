@@ -1,0 +1,9 @@
+Paper: Charitable crowdfunding donation-intention estimation depending on emotional project images using fNIRS-based functional connectivity
+DOI: https://doi.org/10.1371/journal.pone.0303144
+Journal / year: PLoS ONE 2024
+File: 10.1371_journal.pone.0303144.pdf (sha256 5fa771a0e333e1fdbce0aa0a6e72cf302665db5727a0eb70262248a69473ef7d, 2208282 bytes)
+Downloaded from: https://pmc-oa-opendata.s3.amazonaws.com/PMC11078340.1/PMC11078340.1.pdf (final URL https://pmc-oa-opendata.s3.amazonaws.com/PMC11078340.1/PMC11078340.1.pdf)
+Version: publishedVersion (PMC)
+Licence: CC-BY (https://creativecommons.org/licenses/by/4.0/); redistribution allowed.
+Source of the licence statement: NCBI PMC Article Datasets on AWS, metadata s3://pmc-oa-opendata/PMC11078340.1/PMC11078340.1.json field "license_code" = 'CC BY' (is_pmc_openaccess true); retrieved 2026-11-05T11:31:12Z.
+The PDF is included unchanged. Please cite the paper; the licence terms above apply to this file.

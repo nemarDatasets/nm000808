@@ -1,0 +1,72 @@
+{
+ "reader": "table",
+ "include_regex": "Some donation dataset/negative/subject\\d+\\.xlsx$",
+ "group": {
+  "key_regex": "(?P<key>subject\\d+)\\.xlsx$",
+  "roles": {
+   "d780": {
+    "regex": "\\.xlsx$",
+    "table": {
+     "kind": "xlsx",
+     "sheet": "D780",
+     "skiprows": 1,
+     "header": true,
+     "time_col": "Time",
+     "columns": "^ch\\d+$",
+     "channel_regex": "^ch(\\d+)$",
+     "kind_map": {
+      "raw:780": "."
+     },
+     "marker_col": "Marker"
+    }
+   },
+   "d850": {
+    "regex": "\\.xlsx$",
+    "table": {
+     "kind": "xlsx",
+     "sheet": "D850",
+     "skiprows": 1,
+     "header": true,
+     "time_col": "Time",
+     "columns": "^ch\\d+$",
+     "channel_regex": "^ch(\\d+)$",
+     "kind_map": {
+      "raw:850": "."
+     }
+    }
+   }
+  }
+ },
+ "table": {
+  "kind": "xlsx",
+  "sheet": "D780",
+  "skiprows": 1,
+  "header": true,
+  "time_col": "Time",
+  "columns": "^ch\\d+$",
+  "channel_regex": "^ch(\\d+)$",
+  "kind_map": {
+   "raw:780": "."
+  },
+  "marker_col": "Marker"
+ },
+ "subject_regex": "subject(\\d+)\\.xlsx$",
+ "task": "donation",
+ "name": "Charitable crowdfunding donation-intention estimation depending on emotional project images using fNIRS-based functional connectivity (fNIRS)",
+ "license": "CC-BY-4.0",
+ "sidecar_meta": {
+  "ManufacturerName": "OBELAB",
+  "Model": "NIRSIT Lite"
+ },
+ "table_note": "OBELAB NIRSIT Lite xlsx per participant with the two wavelengths in two sheets D780 and D850 (row 1 'SNR : ' + 15 values, row 2 'Time, Marker, ch1..ch15', then samples; lane 7 tables inspect/figshare_collection_7223389.txt) merged into one recording. Paper (PMC11078340): \"A high-density fNIRS device (NIRSIT Lite\", \"five dual-wavelength (780/850 nm) laser diodes and seven photodetectors, resulting in 15 channels\"; paper PLoS One 2024 doi 10.1371/journal.pone.0303144 (PMC11078340): \"The optical signal variation of each channel was sampled at 8.138 Hz\" (= the 0.12288 s Time steps); time from the Time column",
+ "known_gaps": [
+  "only the 'negative' folder is in the released zip",
+  "channel source/detector pairing only in the paper's Fig 1: source/detector indices are the channel numbers 1-15",
+  "Short_ch (ch16-21, all 0 in the inspected file) and Add_info (IMU, gains) sheets not converted; signal unit not stated -> n/a",
+  "Marker codes from the D780 sheet kept as trial_type codes (meaning not stated in the release); the D850 Marker column is identical in the checked file"
+ ],
+ "known_issues": [
+  "Raw light intensity as released contains zero or negative samples in 2 of 64 runs (3 of 1920 channel recordings; 0.1% of all samples). Light intensity is positive, so these are dark or disconnected channels, or values from which the device or export subtracted an offset; the release does not say which. The values are kept as released, so a logarithmic optical-density conversion is undefined for these samples"
+ ],
+ "known_issues_evidence": "lane 9 U (5 Nov 2026): QC (R6/qc/units/figshare_collection_7223389.json) raw NOTE, '>1% non-positive samples'; full scan of the converted SNIRF files (l9/U/scan_raw.py; SNIRF copied/converted without rescaling): 5339 negative and 0 zero samples of 5295300, 3 channel recordings with any non-positive sample, 2 with more than half; no source document states a dark-offset subtraction or another scale, so no relabel"
+}
