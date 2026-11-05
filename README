@@ -1,0 +1,58 @@
+# Charitable crowdfunding donation-intention estimation depending on emotional project images using fNIRS-based functional connectivity (fNIRS)
+
+Private NEMAR copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SNIRF). It is not for publication by this deposit; please obtain and cite the original release.
+
+## Original description (repository metadata, shortened)
+
+Charitable fundraising increasingly relies on online crowdfunding platforms. Project images of charitable crowdfunding use emotional appeals to promote helping behavior. Negative emotions are commonly used to motivate helping behavior because the image of a happy child may not motivate donors to [...]
+
+## Source
+
+- Repository: figshare (figshare_collection:7223389)
+- Dataset DOI: https://doi.org/10.1371/journal.pone.0303144
+- Creators (repository metadata): SuJin Bak; Minsun Yeu; Dongwon Min; Jaehoon Lee; Jichai Jeong
+- Publication year: 2024
+- Licence stated by the source: CC-BY-4.0
+- Associated paper: doi:10.1371/journal.pone.0303144 (Charitable crowdfunding donation-intention estimation depending on emotional project images using fNIRS-based functional connectivity) [paper link (confirmed, repo;title)]
+
+## Contents of this copy
+
+- Recordings converted: 64 of 64 selected (table files in the release); subjects: 64; total duration: 6.025 h.
+- fNIRS recording files found by the census, by format: {'table': 64}. Only the table files were converted.
+- Other files in the release, not converted (file type: count, from the census inventory): {'xlsx': 64, 'tif': 6, 'xls': 2}. They stay available from the source repository.
+- Tasks (BIDS task labels): donation.
+- BIDS channel types in the converted files (channel count over all runs): {'NIRSCWAMPLITUDE': 1920}. channels.tsv units are n/a unless the SNIRF file states a dataUnit.
+
+## Participants
+
+- participants.tsv lists the 64 converted subjects. No per-subject demographic table was found in the release, so only participant_id is given.
+- Paper text on participants (scope as stated in the paper, which may cover a subgroup or a larger sample than this release): "Referring to Ref.[16], per the task group, the target sample size of 64 individuals was determined based on assumptions of a moderate effect size (α = 0.05, pow"
+- Paper text on mean age (scope as stated in the paper, which may cover a subgroup or a larger sample than this release): "Thus, 64 people (32 males and 32 females) from Korea University between 20 and 33 (mean and standard deviation of age: M = 25.67 sd = 2.69 years) participated i"
+- Paper text on sex split (scope as stated in the paper, which may cover a subgroup or a larger sample than this release): "Thus, 64 people (32 males and 32 females) from Korea University between 20 and 33 (mean and standard deviation of age: M = 25.67 sd = 2.69 years) participated i"
+
+## Conversion
+
+- signal tables were written to SNIRF 1.1. Raw light-intensity columns became CW amplitude channels (SNIRF dataType 1, one channel per source-detector pair and wavelength); values are unchanged. The tables carry no probe pair list, so source/detector indices are the channel numbers of the export (S<k>_D<k>), not optode identities; no positions are stored (optodes n/a). Event codes from the marker (or Task) column became stim groups.
+- OBELAB NIRSIT Lite xlsx per participant with the two wavelengths in two sheets D780 and D850 (row 1 'SNR : ' + 15 values, row 2 'Time, Marker, ch1..ch15', then samples; lane 7 tables inspect/figshare_collection_7223389.txt) merged into one recording. Paper (PMC11078340): "A high-density fNIRS device (NIRSIT Lite", "five dual-wavelength (780/850 nm) laser diodes and seven photodetectors, resulting in 15 channels"; paper PLoS One 2024 doi 10.1371/journal.pone.0303144 (PMC11078340): "The optical signal variation of each channel was sampled at 8.138 Hz" (= the 0.12288 s Time steps); time from the Time column
+- Subject labels: plain source codes are kept; other source codes (names, initials, dates in folder names) are replaced by p###. The source-file -> BIDS mapping is kept by the depositor and not included.
+- No signal was filtered, resampled, cropped or rescaled. The conversion was checked by re-reading every output SNIRF and comparing samples, time vector and channel list with the source file (all equal), and by counting events independently in the source.
+- 64 of 64 converted files open with mne.io.read_raw_snirf (MNE-Python).
+- Original files are not included under sourcedata/ in this copy (they keep acquisition dates and source folder names that this copy removes); they remain available from the source repository.
+- Notes from the readers: one recording released as 1 files (d780, d850); channels merged, time from the first file; signal table without a probe layout: source/detector indices are the table channel numbers.
+
+## Optode positions
+
+- The converted recording files carry no optode positions. Probe layouts or positions kept in other files of the release (for example probeInfo.mat or layout files) are not converted; optodes.tsv lists the optodes with n/a coordinates.
+- Census position class: (e) none.
+
+## Events
+
+- 640 events over all runs, one events.tsv per run with events; trial_type is the stimulus name in the source file.
+
+## Known gaps
+
+- only the 'negative' folder is in the released zip.
+- channel source/detector pairing only in the paper's Fig 1: source/detector indices are the channel numbers 1-15.
+- Short_ch (ch16-21, all 0 in the inspected file) and Add_info (IMU, gains) sheets not converted; signal unit not stated -> n/a.
+- Marker codes from the D780 sheet kept as trial_type codes (meaning not stated in the release); the D850 Marker column is identical in the checked file.
+

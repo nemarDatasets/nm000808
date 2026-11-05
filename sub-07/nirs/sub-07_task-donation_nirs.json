@@ -1,0 +1,9 @@
+{
+  "TaskName": "donation",
+  "SamplingFrequency": 8.13802,
+  "NIRSChannelCount": 30,
+  "NIRSSourceOptodeCount": 15,
+  "NIRSDetectorOptodeCount": 15,
+  "RecordingDuration": 333.005,
+  "RecordingType": "continuous"
+}
