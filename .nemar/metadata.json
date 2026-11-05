@@ -1,6 +1,11 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "Charitable crowdfunding donation-intention estimation depending on emotional project images using fNIRS-based functional connectivity (fNIRS)",
+  "description": "fNIRS recordings from 64 participants (32 male, 32 female; ages 20-33) viewing emotional project images from charitable crowdfunding campaigns, collected to estimate donation intention using functional connectivity. Data were acquired with a 15-channel dual-wavelength (780/850 nm) NIRSIT Lite device and converted to BIDS-NIRS (SNIRF) with event markers for the donation task.",
+  "methods_description": "Recordings used an OBELAB NIRSIT Lite high-density fNIRS device with five dual-wavelength (780/850 nm) laser sources and seven detectors, giving 15 channels sampled at about 8.138 Hz. Participants performed a donation task with emotional project images, and stimulus markers were stored as events.",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
   "authors": {
     "SuJin Bak": {
       "orcid": "0000-0001-6917-5560"
@@ -12,6 +17,28 @@
       "orcid": "0000-0003-0225-8534"
     }
   },
+  "keywords": [
+    {
+      "term": "fNIRS"
+    },
+    {
+      "term": "functional connectivity"
+    },
+    {
+      "term": "charitable crowdfunding"
+    },
+    {
+      "term": "donation intention"
+    },
+    {
+      "term": "emotional images"
+    },
+    {
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.1371/journal.pone.0303144",
@@ -29,45 +56,18 @@
       "relation_type": "IsDescribedBy"
     }
   ],
-  "title": "Charitable crowdfunding donation-intention estimation depending on emotional project images using fNIRS-based functional connectivity (fNIRS)",
-  "license": "CC-BY-4.0",
-  "dataset_type": "raw",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "fNIRS Dataset",
   "modalities": [
     "nirs"
   ],
-  "resource_type_specific": "fNIRS Dataset",
   "sizes": [
-    "47.41 MB (65 files)"
+    "94.85 MB (129 files)"
   ],
   "formats": [
     ".json",
     ".snirf",
     ".tsv"
   ],
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 64 young adults (32 male, 32 female) at Korea University who viewed emotional images used in charitable crowdfunding projects. It was collected to estimate donation intention from fNIRS-based functional connectivity. Recordings were made with a 15-channel dual-wavelength (780/850 nm) NIRSIT Lite system and are provided in BIDS-NIRS (SNIRF) format with stimulus events.",
-  "methods_description": "Continuous-wave fNIRS was acquired with an OBELAB NIRSIT Lite device (five dual-wavelength 780/850 nm laser sources, seven photodetectors, 15 channels) at about 8.138 Hz while participants performed a donation task with emotional project images. Source tables were converted to SNIRF without filtering or resampling.",
-  "keywords": [
-    {
-      "term": "fNIRS"
-    },
-    {
-      "term": "functional connectivity"
-    },
-    {
-      "term": "crowdfunding"
-    },
-    {
-      "term": "donation intention"
-    },
-    {
-      "term": "emotion"
-    },
-    {
-      "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
-    }
-  ],
-  "source_hash": "368594450af13ca27b3bf502ead784030020931fb802dacd74890380eaf0e2cb"
+  "source_hash": "d88331cf7d099593ab4695453eb50c505c9d26f227ef608a1cc9e035223b3e79"
 }
