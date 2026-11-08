@@ -1,0 +1,316 @@
+{
+ "nm": "nm000808",
+ "written_utc": "2026-11-08T16:54:33Z",
+ "matched_against": {
+  "repo": "nemarDatasets/nm000808",
+  "branch": "main",
+  "sha": "003c145f845e3c3cd0dfe375823ce1a20486637e",
+  "commit_date": "2026-11-05T20:45:14+00:00",
+  "commit_subject": "Update NEMAR metadata (pipeline: validated) [skip ci]",
+  "cloned_utc": "2026-11-08T15:27:19Z",
+  "method": "fresh git clone --depth 1 --filter=blob:limit=2m of main (text files only), read-only"
+ },
+ "document": {
+  "k": 0,
+  "doi": "10.1371/journal.pone.0303144",
+  "title": "Charitable crowdfunding donation-intention estimation depending on emotional project images using fNIRS-based functional connectivity",
+  "source_kind": "deposit sourcedata/paper copy (PDF)",
+  "source_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11078340.1/PMC11078340.1.pdf",
+  "indexed_text": "text/nm000808__0.txt",
+  "kind": "paper",
+  "first_author": "SuJin Bak",
+  "year": 2024,
+  "licence_of_this_copy": "CC-BY (https://creativecommons.org/licenses/by/4.0/); redistribution allowed.",
+  "plain_text": "text/nm000808.txt",
+  "meta": "text/nm000808.meta.json"
+ },
+ "association": {
+  "verdict": "confirmed",
+  "evidence": [
+   {
+    "what": "data statement",
+    "paper": "figshare collection 7223389 carries the paper's abstract; deposit cites the paper DOI",
+    "deposit": "ReferencesAndLinks doi:10.1371/journal.pone.0303144; README associated paper (confirmed, repo)",
+    "quote": "Charitable fundraising increasingly relies on online crowdfunding platforms.",
+    "location": "record > description (figshare)",
+    "source": "https://api.figshare.com/v2/collections/7223389 [repository record (DataCite / repository API); paper doi:; record > description (figshare), paragraph 0 of text/nm000808__9.txt]"
+   },
+   {
+    "what": "N",
+    "paper": "64 participants",
+    "deposit": "64 sub-* folders",
+    "quote": "Thus, 64 people (32 males and 32 females) from Korea University between 20 and 33",
+    "location": "page 3",
+    "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11078340.1/PMC11078340.1.pdf [deposit sourcedata/paper copy (PDF); paper doi:10.1371/journal.pone.0303144; page 3, paragraph 16 of text/nm000808__0.txt]"
+   },
+   {
+    "what": "task",
+    "paper": "online donation task with positive/negative/neutral project images",
+    "deposit": "TaskName donation",
+    "quote": "Using the fNIRS device, we recorded hemodynamic responses during the online donation task protocol.",
+    "location": "page 5",
+    "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11078340.1/PMC11078340.1.pdf [deposit sourcedata/paper copy (PDF); paper doi:10.1371/journal.pone.0303144; page 5, paragraph 24 of text/nm000808__0.txt]"
+   },
+   {
+    "what": "device",
+    "paper": "NIRSIT Lite (OBELAB), 780/850 nm, 8.138 Hz, 5 sources x 7 detectors, 15 channels",
+    "deposit": "OBELAB NIRSIT Lite, 8.13802 Hz, 780/850, 15 pairs",
+    "quote": "A high-density fNIRS device (NIRSIT Lite; OBELAB, Seoul, Korea) measured the relative changes in oxy-Hb and deoxy-Hb.",
+    "location": "page 3",
+    "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11078340.1/PMC11078340.1.pdf [deposit sourcedata/paper copy (PDF); paper doi:10.1371/journal.pone.0303144; page 3, paragraph 18 of text/nm000808__0.txt]"
+   },
+   {
+    "what": "authors",
+    "paper": "Bak S., Yeu M., Min D., Lee J., Jeong J. (PLOS ONE 2024)",
+    "deposit": "Authors: SuJin Bak; Minsun Yeu; Dongwon Min; Jaehoon Lee; Jichai Jeong"
+   }
+  ],
+  "note": null
+ },
+ "fields": [
+  {
+   "fact": "device.make",
+   "deposit": {
+    "value": "OBELAB",
+    "file": "sub-01/nirs/sub-01_task-donation_nirs.json (Manufacturer; 1 distinct value(s) over 64 sidecars)"
+   },
+   "paper": {
+    "value": "OBELAB",
+    "quote": "A high-density fNIRS device (NIRSIT Lite; OBELAB, Seoul, Korea) measured the relative changes in oxy-Hb and deoxy-Hb.",
+    "location": "page 3",
+    "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11078340.1/PMC11078340.1.pdf [deposit sourcedata/paper copy (PDF); paper doi:10.1371/journal.pone.0303144; page 3, paragraph 18 of text/nm000808__0.txt]"
+   },
+   "verdict": "agree"
+  },
+  {
+   "fact": "device.model",
+   "deposit": {
+    "value": "NIRSIT Lite",
+    "file": "sub-01/nirs/sub-01_task-donation_nirs.json (ManufacturersModelName; 1 distinct value(s) over 64 sidecars)"
+   },
+   "paper": {
+    "value": "NIRSIT Lite",
+    "quote": "A high-density fNIRS device (NIRSIT Lite; OBELAB, Seoul, Korea) measured the relative changes in oxy-Hb and deoxy-Hb.",
+    "location": "page 3",
+    "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11078340.1/PMC11078340.1.pdf [deposit sourcedata/paper copy (PDF); paper doi:10.1371/journal.pone.0303144; page 3, paragraph 18 of text/nm000808__0.txt]"
+   },
+   "verdict": "agree"
+  },
+  {
+   "fact": "device.wavelengths_nm",
+   "deposit": {
+    "value": [
+     780,
+     850
+    ],
+    "file": "sub-01/nirs/sub-01_task-donation_channels.tsv (wavelength_nominal column)"
+   },
+   "paper": {
+    "value": [
+     780,
+     850
+    ],
+    "quote": "which has five dual-wavelength (780/850 nm) laser diodes and seven photodetectors, resulting in 15 channels",
+    "location": "page 3",
+    "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11078340.1/PMC11078340.1.pdf [deposit sourcedata/paper copy (PDF); paper doi:10.1371/journal.pone.0303144; page 3, paragraph 18 of text/nm000808__0.txt]"
+   },
+   "verdict": "agree"
+  },
+  {
+   "fact": "device.sampling_rate_hz",
+   "deposit": {
+    "value": 8.13802,
+    "file": "sub-01/nirs/sub-01_task-donation_nirs.json (SamplingFrequency; 1 distinct value(s) over 64 sidecars)"
+   },
+   "paper": {
+    "value": 8.138,
+    "quote": "The optical signal variation of each channel was sampled at 8.138 Hz.",
+    "location": "page 3",
+    "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11078340.1/PMC11078340.1.pdf [deposit sourcedata/paper copy (PDF); paper doi:10.1371/journal.pone.0303144; page 3, paragraph 18 of text/nm000808__0.txt]"
+   },
+   "verdict": "agree"
+  },
+  {
+   "fact": "placement.n_sources",
+   "deposit": {
+    "value": 15,
+    "file": "sub-01/nirs/sub-01_task-donation_nirs.json (NIRSSourceOptodeCount; 1 distinct value(s) over 64 sidecars)"
+   },
+   "paper": {
+    "value": 5,
+    "quote": "which has five dual-wavelength (780/850 nm) laser diodes and seven photodetectors, resulting in 15 channels",
+    "location": "page 3",
+    "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11078340.1/PMC11078340.1.pdf [deposit sourcedata/paper copy (PDF); paper doi:10.1371/journal.pone.0303144; page 3, paragraph 18 of text/nm000808__0.txt]"
+   },
+   "verdict": "disagree"
+  },
+  {
+   "fact": "placement.n_detectors",
+   "deposit": {
+    "value": 15,
+    "file": "sub-01/nirs/sub-01_task-donation_nirs.json (NIRSDetectorOptodeCount; 1 distinct value(s) over 64 sidecars)"
+   },
+   "paper": {
+    "value": 7,
+    "quote": "which has five dual-wavelength (780/850 nm) laser diodes and seven photodetectors, resulting in 15 channels",
+    "location": "page 3",
+    "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11078340.1/PMC11078340.1.pdf [deposit sourcedata/paper copy (PDF); paper doi:10.1371/journal.pone.0303144; page 3, paragraph 18 of text/nm000808__0.txt]"
+   },
+   "verdict": "disagree"
+  },
+  {
+   "fact": "placement.n_channels",
+   "deposit": {
+    "value": 15,
+    "file": "sub-01/nirs/sub-01_task-donation_channels.tsv and the other *_channels.tsv (distinct source-detector pairs per file)"
+   },
+   "paper": {
+    "value": 15,
+    "quote": "Gray-filled circles indicate fifteen channels consisting of five sources (red squares) and seven detectors (blue-filled circles).",
+    "location": "page 4",
+    "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11078340.1/PMC11078340.1.pdf [deposit sourcedata/paper copy (PDF); paper doi:10.1371/journal.pone.0303144; page 4, paragraph 22 of text/nm000808__0.txt]"
+   },
+   "verdict": "agree"
+  },
+  {
+   "fact": "placement.sd_distance_mm",
+   "deposit": null,
+   "paper": {
+    "value": 30,
+    "quote": "resulting in 15 channels, with each a source and detector around 3 cm apart",
+    "location": "page 3",
+    "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11078340.1/PMC11078340.1.pdf [deposit sourcedata/paper copy (PDF); paper doi:10.1371/journal.pone.0303144; page 3, paragraph 18 of text/nm000808__0.txt]"
+   },
+   "verdict": "fill",
+   "note": "around 3 cm"
+  },
+  {
+   "fact": "placement.regions",
+   "deposit": null,
+   "paper": {
+    "value": [
+     "prefrontal cortex (right and left)"
+    ],
+    "quote": "Channels 1–7 indicate the right PFC, and the rest indicate the left PFC.",
+    "location": "page 11",
+    "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11078340.1/PMC11078340.1.pdf [deposit sourcedata/paper copy (PDF); paper doi:10.1371/journal.pone.0303144; page 11, paragraph 57 of text/nm000808__0.txt]"
+   },
+   "verdict": "fill"
+  },
+  {
+   "fact": "participants.n",
+   "deposit": {
+    "value": 64,
+    "file": "sub-* folders (64); participants.tsv rows 64"
+   },
+   "paper": {
+    "value": 64,
+    "quote": "Thus, 64 people (32 males and 32 females) from Korea University between 20 and 33 (mean and standard deviation of age: M = 25.67 sd = 2.69 years) participated in a same-day fNIRS study.",
+    "location": "page 3",
+    "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11078340.1/PMC11078340.1.pdf [deposit sourcedata/paper copy (PDF); paper doi:10.1371/journal.pone.0303144; page 3, paragraph 16 of text/nm000808__0.txt]"
+   },
+   "verdict": "agree"
+  },
+  {
+   "fact": "participants.age_mean",
+   "deposit": null,
+   "paper": {
+    "value": 25.67,
+    "quote": "between 20 and 33 (mean and standard deviation of age: M = 25.67 sd = 2.69 years)",
+    "location": "page 3",
+    "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11078340.1/PMC11078340.1.pdf [deposit sourcedata/paper copy (PDF); paper doi:10.1371/journal.pone.0303144; page 3, paragraph 16 of text/nm000808__0.txt]"
+   },
+   "verdict": "fill"
+  },
+  {
+   "fact": "participants.age_sd",
+   "deposit": null,
+   "paper": {
+    "value": 2.69,
+    "quote": "between 20 and 33 (mean and standard deviation of age: M = 25.67 sd = 2.69 years)",
+    "location": "page 3",
+    "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11078340.1/PMC11078340.1.pdf [deposit sourcedata/paper copy (PDF); paper doi:10.1371/journal.pone.0303144; page 3, paragraph 16 of text/nm000808__0.txt]"
+   },
+   "verdict": "fill"
+  },
+  {
+   "fact": "participants.age_range",
+   "deposit": null,
+   "paper": {
+    "value": [
+     20,
+     33
+    ],
+    "quote": "between 20 and 33 (mean and standard deviation of age: M = 25.67 sd = 2.69 years)",
+    "location": "page 3",
+    "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11078340.1/PMC11078340.1.pdf [deposit sourcedata/paper copy (PDF); paper doi:10.1371/journal.pone.0303144; page 3, paragraph 16 of text/nm000808__0.txt]"
+   },
+   "verdict": "fill"
+  },
+  {
+   "fact": "participants.age_unit",
+   "deposit": null,
+   "paper": {
+    "value": "years",
+    "quote": "between 20 and 33 (mean and standard deviation of age: M = 25.67 sd = 2.69 years)",
+    "location": "page 3",
+    "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11078340.1/PMC11078340.1.pdf [deposit sourcedata/paper copy (PDF); paper doi:10.1371/journal.pone.0303144; page 3, paragraph 16 of text/nm000808__0.txt]"
+   },
+   "verdict": "fill"
+  },
+  {
+   "fact": "participants.population",
+   "deposit": null,
+   "paper": {
+    "value": "adults",
+    "quote": "Thus, 64 people (32 males and 32 females) from Korea University between 20 and 33",
+    "location": "page 3",
+    "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11078340.1/PMC11078340.1.pdf [deposit sourcedata/paper copy (PDF); paper doi:10.1371/journal.pone.0303144; page 3, paragraph 16 of text/nm000808__0.txt]"
+   },
+   "verdict": "fill",
+   "note": "right-handed university adults; sensory impairment, epilepsy and brain injury excluded"
+  }
+ ],
+ "ethics": {
+  "committee": {
+   "value": "Korea University Institutional Review Board",
+   "quote": "All experimental procedures were approved by the Korea University Institutional Review Board (KUIRB-2022-0318-01).",
+   "location": "page 3",
+   "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11078340.1/PMC11078340.1.pdf [deposit sourcedata/paper copy (PDF); paper doi:10.1371/journal.pone.0303144; page 3, paragraph 18 of text/nm000808__0.txt]"
+  },
+  "protocol_number": {
+   "value": "KUIRB-2022-0318-01",
+   "quote": "All experimental procedures were approved by the Korea University Institutional Review Board (KUIRB-2022-0318-01).",
+   "location": "page 3",
+   "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11078340.1/PMC11078340.1.pdf [deposit sourcedata/paper copy (PDF); paper doi:10.1371/journal.pone.0303144; page 3, paragraph 18 of text/nm000808__0.txt]"
+  },
+  "consent": {
+   "value": "written informed consent",
+   "quote": "All participants provided written informed consent to participate in the study.",
+   "location": "page 3",
+   "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11078340.1/PMC11078340.1.pdf [deposit sourcedata/paper copy (PDF); paper doi:10.1371/journal.pone.0303144; page 3, paragraph 18 of text/nm000808__0.txt]"
+  }
+ },
+ "name_check": {
+  "name": "fNIRS of donation intention for emotional crowdfunding images (Bak et al. 2024)",
+  "parsed": {
+   "surname": "Bak",
+   "year": 2024
+  },
+  "document_first_author": "SuJin Bak",
+  "document_year": 2024,
+  "mismatches": []
+ },
+ "_paperenrich": {
+  "written_by": "paperenrich writer lane (subagent 9150a19c)",
+  "screen": "fnirs_bids.enrich.screen_generated (dataset forbidden tokens)",
+  "withheld_paths": [],
+  "copy_licence": "CC-BY",
+  "quotes": "as matched",
+  "NIRSPlacementScheme_rule": {
+   "class": "none",
+   "why": "no placement facts"
+  },
+  "cap_rule": "no holder fact"
+ }
+}

@@ -27,5 +27,8 @@
     }
   ],
   "HowToAcknowledge": "Please cite the original data release and the associated paper (doi:10.1371/journal.pone.0303144).",
-  "DatasetVersion": "1.0.1"
+  "DatasetVersion": "1.0.1",
+  "EthicsApprovals": [
+    "All experimental procedures were approved by the Korea University Institutional Review Board (KUIRB-2022-0318-01)."
+  ]
 }
