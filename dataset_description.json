@@ -30,5 +30,8 @@
   "DatasetVersion": "1.0.1",
   "EthicsApprovals": [
     "All experimental procedures were approved by the Korea University Institutional Review Board (KUIRB-2022-0318-01)."
+  ],
+  "Funding": [
+    "the Ministry of Education of the Republic of Korea and the National Research Foundation of Korea, NRF-2023S1A5A8076043; NRF-2021S1A5A2A01067613"
   ]
 }
