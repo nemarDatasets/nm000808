@@ -2,7 +2,7 @@
 
 - Paper: SuJin Bak (first author) (2024). Charitable crowdfunding donation-intention estimation depending on emotional project images using fNIRS-based functional connectivity. PLoS ONE. https://doi.org/10.1371/journal.pone.0303144
 - Association: confirmed (data statement: figshare collection 7223389 carries the paper's abstract; deposit cites the paper DOI / deposit ReferencesAndLinks doi:10.1371/journal.pone.0303 [...]; N: 64 participants / deposit 64 sub-* folders; task: online donation task with positive/negative/neutral project images / deposit TaskName donation; device: NIRSIT Lite (OBELAB), 780/850 nm, 8.138 Hz, 5 sources x 7 detectors, 15 channels / deposit OBELAB NIRSIT Lite, 8.13802 Hz, 780/850, 15 pairs; authors: Bak S., Yeu M., Min D., Lee J., Jeong J. (PLOS ONE 2024) / deposit Authors: SuJin Bak; Minsun Yeu; Dongwon Min; Jaehoon Lee; Jichai Jeong).
-- Match made by the facts lane against commit 003c145f845e3c3cd0dfe375823ce1a20486637e; written into the deposit by the paperenrich writer lane (subagent 9150a19c).
+- Checked against commit 003c145f845e of this dataset.
 - Licence of the copy used: CC-BY.
 - Quotes are verbatim from the paper/report; quotes that the privacy screen flags are withheld (source/page kept).
 - Verdicts: agree = same value; fill = stated by the paper/report, missing in the deposit; disagree = different value (the data are kept; see README Known issues).
