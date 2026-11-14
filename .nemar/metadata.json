@@ -1,9 +1,9 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "fNIRS of donation intention for emotional crowdfunding images (Bak et al. 2024)",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 64 participants performing an online charitable donation task. Participants viewed emotional crowdfunding project images, and the recordings were made with a 15-channel, dual-wavelength (780/850 nm) NIRSIT Lite device. Only the negative-image condition is included in this release. The data are converted to BIDS-NIRS (SNIRF) and support estimation of donation intention from fNIRS-based functional connectivity.",
-  "methods_description": "Recordings were acquired with an OBELAB NIRSIT Lite high-density fNIRS device using five dual-wavelength (780/850 nm) laser sources and seven photodetectors, giving 15 channels sampled at about 8.138 Hz. Participants (32 male, 32 female, aged 20-33) performed an online donation task with emotional project images. Raw continuous-wave amplitude tables were converted to SNIRF without filtering or resampling.",
+  "title": "fNIRS with motion of connectivity during donation decisions for emotional crowdfunding images (Bak et al. 2024)",
+  "description": "Functional near-infrared spectroscopy (fNIRS) recordings from 64 healthy adults (32 male, 32 female) who viewed emotional charitable crowdfunding project images and made donation decisions. The data were acquired with a 15-channel continuous-wave NIRSIT Lite device at 780/850 nm and are intended for studying functional connectivity and donation-intention estimation. This copy is converted to BIDS-NIRS (SNIRF) from the public figshare release.",
+  "methods_description": "Recordings were made with an OBELAB NIRSIT Lite continuous-wave fNIRS system (five dual-wavelength 780/850 nm laser sources, seven photodetectors, 15 channels) sampled at about 8.138 Hz while participants performed a donation decision task. Raw light-intensity tables were converted to SNIRF CW amplitude channels without filtering or resampling.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -22,20 +22,21 @@
       "term": "fNIRS"
     },
     {
-      "term": "Near-Infrared Spectroscopy"
-    },
-    {
-      "term": "donation intention"
+      "term": "functional connectivity"
     },
     {
       "term": "crowdfunding"
     },
     {
-      "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH"
+      "term": "donation decision"
     },
     {
-      "term": "functional connectivity"
+      "term": "emotional images"
+    },
+    {
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     }
   ],
   "related_identifiers": [
@@ -55,13 +56,23 @@
       "relation_type": "IsDescribedBy"
     }
   ],
+  "funding_references": [
+    {
+      "funder_name": "National Research Foundation of Korea",
+      "award_number": "NRF-2023S1A5A8076043"
+    },
+    {
+      "funder_name": "National Research Foundation of Korea",
+      "award_number": "NRF-2021S1A5A2A01067613"
+    }
+  ],
   "resource_type_general": "Dataset",
   "resource_type_specific": "fNIRS Dataset",
   "modalities": [
     "nirs"
   ],
   "sizes": [
-    "165 MB (139 files)"
+    "222 MB (140 files)"
   ],
   "formats": [
     ".json",
@@ -77,18 +88,5 @@
     ".xls",
     ".zip"
   ],
-  "funding_references": [
-    {
-      "funder_name": "National Research Foundation of Korea",
-      "award_number": "NRF-2023S1A5A8076043"
-    },
-    {
-      "funder_name": "National Research Foundation of Korea",
-      "award_number": "NRF-2021S1A5A2A01067613"
-    },
-    {
-      "funder_name": "Ministry of Education of the Republic of Korea"
-    }
-  ],
-  "source_hash": "9410aea85692aee7d4bb4b1981d3442703bf216579e48ea37e70e85a90f6e140"
+  "source_hash": "ab1f46e0e50235b676909bfdbe688e54f710375fa060dffe9debf58047d469f9"
 }
