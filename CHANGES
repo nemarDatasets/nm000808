@@ -1,3 +1,9 @@
+1.0.8
+  - Name changed to "fNIRS with motion of connectivity during donation decisions for emotional crowdfunding images (Bak et al. 2024)" (was "fNIRS of donation intention for emotional crowdfunding images (Bak et al. 2024)"); README title updated to match
+  - README and sourcedata licence lines updated to match the source's stated licence (re-checked 2026-11-13)
+  - GeneratedBy CodeURL now points to the conversion code kept in this deposit (code/); the previous URL did not resolve
+  - Paper DOI badge added to README (for the EEGDash 'Read paper' link)
+
 1.0.7
   - In 64 documents under sourcedata/, document-author properties that named persons who are not listed authors were replaced by the neutral placeholder "anonymized"; 64 of these documents are inside ZIP archives, which were rebuilt with every other member byte-identical; all other content is unchanged.
 
