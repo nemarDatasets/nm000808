@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "fNIRS with motion of connectivity during donation decisions for emotional crowdfunding images (Bak et al. 2024)",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 64 healthy adults (32 male, 32 female) who made donation decisions while viewing emotional project images from charitable crowdfunding campaigns. Data were acquired with a 15-channel continuous-wave NIRSIT Lite system (780/850 nm) and converted to BIDS-NIRS in SNIRF format. The data support analyses of fNIRS-based functional connectivity and donation intention in relation to emotional appeals.",
-  "methods_description": "Participants completed an online donation task with crowdfunding project images while hemodynamic signals were recorded using an OBELAB NIRSIT Lite device (5 dual-wavelength sources at 780/850 nm, 7 detectors, 15 channels, about 8.138 Hz sampling). Raw continuous-wave amplitude tables were converted to SNIRF with event markers stored as stimulus events.",
+  "description": "This dataset contains continuous-wave fNIRS recordings from 64 healthy adults (32 male, 32 female; ages 20-33) performing an online donation decision task with emotional charitable crowdfunding project images. Recordings were acquired with a 15-channel NIRSIT Lite device at 780/850 nm and converted to BIDS-NIRS (SNIRF). The data support analysis of fNIRS-based functional connectivity and donation intention in response to emotional appeals.",
+  "methods_description": "fNIRS was recorded with an OBELAB NIRSIT Lite (5 dual-wavelength 780/850 nm laser sources, 7 photodetectors, 15 channels) sampled at about 8.138 Hz while participants made donation decisions for crowdfunding project images. Raw light-intensity tables were converted to SNIRF CW amplitude channels without filtering or resampling.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -25,13 +25,13 @@
       "term": "functional connectivity"
     },
     {
-      "term": "donation decision-making"
+      "term": "donation decision"
     },
     {
       "term": "crowdfunding"
     },
     {
-      "term": "emotional images"
+      "term": "emotion"
     },
     {
       "term": "Spectroscopy, Near-Infrared",
@@ -88,5 +88,5 @@
     ".xls",
     ".zip"
   ],
-  "source_hash": "35b504b37cd548e9b0706e281d6ceaed53c88b5ffa628f2fa1b3d852c8942526"
+  "source_hash": "1b47a9dc5dc9e1f145501c9feaf6dc97b19d19a87477db7a2690665e920e8789"
 }
