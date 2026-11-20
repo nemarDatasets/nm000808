@@ -1,9 +1,9 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "fNIRS with motion of connectivity during donation decisions for emotional crowdfunding images (Bak et al. 2024)",
-  "description": "This dataset contains continuous-wave fNIRS recordings from 64 healthy adults (32 male, 32 female; ages 20-33) performing an online donation decision task with emotional charitable crowdfunding project images. Recordings were acquired with a 15-channel NIRSIT Lite device at 780/850 nm and converted to BIDS-NIRS (SNIRF). The data support analysis of fNIRS-based functional connectivity and donation intention in response to emotional appeals.",
-  "methods_description": "fNIRS was recorded with an OBELAB NIRSIT Lite (5 dual-wavelength 780/850 nm laser sources, 7 photodetectors, 15 channels) sampled at about 8.138 Hz while participants made donation decisions for crowdfunding project images. Raw light-intensity tables were converted to SNIRF CW amplitude channels without filtering or resampling.",
+  "title": "Charitable crowdfunding donation-intention estimation depending on emotional project images using fNIRS-based functional connectivity (fNIRS)",
+  "description": "Functional near-infrared spectroscopy (fNIRS) recordings from 64 participants (32 male, 32 female; ages 20-33) performing an online charitable crowdfunding donation task with emotional project images. The dataset supports estimation of donation intention from fNIRS-based functional connectivity. Data were recorded with an OBELAB NIRSIT Lite device (780/850 nm, 15 channels) and converted to BIDS-NIRS (SNIRF). Note: only the 'negative' image condition folder is present in the released data.",
+  "methods_description": "Continuous-wave fNIRS was recorded with an OBELAB NIRSIT Lite (five dual-wavelength 780/850 nm laser sources, seven detectors, 15 channels, about 8.138 Hz sampling) while participants viewed charitable crowdfunding project images and made donation decisions. Source tables were converted to SNIRF without filtering or resampling. Note: the paper states 5 sources and 7 detectors, whereas the converted files, which carry no probe layout, index source and detector by channel number (1-15); the data were kept as released.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -25,18 +25,22 @@
       "term": "functional connectivity"
     },
     {
-      "term": "donation decision"
+      "term": "charitable crowdfunding"
     },
     {
-      "term": "crowdfunding"
+      "term": "donation intention"
     },
     {
-      "term": "emotion"
+      "term": "emotional images"
+    },
+    {
+      "term": "Decision Making",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D003657"
     },
     {
       "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+      "subject_scheme": "MeSH"
     }
   ],
   "related_identifiers": [
@@ -64,6 +68,9 @@
     {
       "funder_name": "National Research Foundation of Korea",
       "award_number": "NRF-2021S1A5A2A01067613"
+    },
+    {
+      "funder_name": "Ministry of Education of the Republic of Korea"
     }
   ],
   "resource_type_general": "Dataset",
@@ -86,7 +93,8 @@
     ".tsv",
     ".txt",
     ".xls",
+    ".yml",
     ".zip"
   ],
-  "source_hash": "1b47a9dc5dc9e1f145501c9feaf6dc97b19d19a87477db7a2690665e920e8789"
+  "source_hash": "c23f16769fd8e19b200b0c925c6a6152b30fbe458018f6593bb70a555c25d2ad"
 }
