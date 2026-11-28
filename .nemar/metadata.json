@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "enriched",
   "title": "Charitable crowdfunding donation-intention estimation depending on emotional project images using fNIRS-based functional connectivity (fNIRS)",
-  "description": "This dataset contains fNIRS recordings from 64 healthy adults (32 male, 32 female; aged 20-33) performing an online charitable crowdfunding donation task with emotional project images. It was collected to estimate donation intention from fNIRS-based functional connectivity. Only the negative-image condition is included in the released data. The data were recorded with a 15-channel NIRSIT Lite device (780/850 nm) and converted to BIDS-NIRS in SNIRF format. The paper describes 5 sources and 7 detectors, but the deposited files index sources and detectors as the channel numbers 1-15.",
-  "methods_description": "Continuous-wave fNIRS was recorded with an OBELAB NIRSIT Lite (780 and 850 nm laser diodes, 5 sources and 7 detectors, 15 channels, about 8.138 Hz sampling) while participants made donation decisions on emotional crowdfunding project images. Source tables were converted to SNIRF 1.1 as CW amplitude channels, with event markers converted to stimulus events.",
+  "description": "This dataset contains continuous-wave fNIRS recordings from 64 participants (32 male, 32 female; ages 20-33) at Korea University performing an online charitable crowdfunding donation task. Participants viewed emotional project images and made donation decisions, supporting estimation of donation intention from fNIRS-based functional connectivity. Only the negative image condition is included in this release; the positive and neutral conditions described in the paper are not part of the released data. Data were recorded with an OBELAB NIRSIT Lite (780/850 nm, 15 channels) and converted to BIDS-NIRS in SNIRF format.",
+  "methods_description": "Recordings used an OBELAB NIRSIT Lite high-density fNIRS device with dual-wavelength (780/850 nm) laser sources and photodetectors, giving 15 channels sampled at about 8.138 Hz. Participants completed an online donation task with emotional project images, and event markers were converted to BIDS events files. Raw light-intensity values are kept as CW amplitude channels without filtering or resampling.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -25,7 +25,7 @@
       "term": "functional connectivity"
     },
     {
-      "term": "crowdfunding"
+      "term": "charitable crowdfunding"
     },
     {
       "term": "donation intention"
@@ -97,5 +97,5 @@
     ".yml",
     ".zip"
   ],
-  "source_hash": "3672dc90ffad9e2a1bacdc08b4023b9cace18e6710ac706f783cfe726a41e6aa"
+  "source_hash": "7adfb1823bc707c5bb42dece2069755da8d01e6c43ce3dddc023c502c54be2e2"
 }
