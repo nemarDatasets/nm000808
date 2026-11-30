@@ -1,3 +1,9 @@
+1.0.16 2026-11-30
+  - README: the mapping from source codes to BIDS labels is stated to be in sourcedata/subject_map.tsv (it said the mapping was not included).
+  - sourcedata/README: heading no longer calls this copy private.
+  - No data file changed.
+  - Version in dataset_description.json set to 1.0.16 (was 1.0.15).
+
 1.0.15 2026-11-29
   - SourceDatasets: URL set to the PLOS figshare record https://plos.figshare.com/articles/dataset/25775125 (the S1 data file of the paper, CC BY 4.0 in the figshare API); the DOI 10.1371/journal.pone.0303144.s001 removed from SourceDatasets because it resolves to the paper. The paper DOI stays in ReferencesAndLinks.
   - CHANGES: names of internal work steps and people removed from the descriptions.
