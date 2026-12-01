@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Charitable crowdfunding donation-intention estimation depending on emotional project images using fNIRS-based functional connectivity (fNIRS)",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 64 young adults (32 male, 32 female) who made donation decisions while viewing emotional project images from charitable crowdfunding campaigns. It was collected to estimate donation intention from fNIRS-based functional connectivity. Recordings were made with a 15-channel dual-wavelength (780/850 nm) NIRSIT Lite system and converted to BIDS-NIRS (SNIRF) format from the public figshare release.",
-  "methods_description": "Participants performed a donation decision task while a NIRSIT Lite device (five dual-wavelength 780/850 nm laser sources, seven photodetectors, 15 channels) recorded continuous-wave amplitude at about 8.138 Hz. Stimulus events were stored as markers. Raw table exports were converted to SNIRF 1.1 without filtering or resampling.",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 64 participants performing an online charitable crowdfunding donation task with emotional project images. It was collected to estimate donation intention from fNIRS-based functional connectivity. Data are converted to BIDS-NIRS (SNIRF) from the public figshare release and include 640 events across all runs.",
+  "methods_description": "Recordings used an OBELAB NIRSIT Lite high-density continuous-wave fNIRS device with dual wavelengths (780/850 nm) and 15 channels, sampled at about 8.138 Hz. Participants (32 male, 32 female, aged 20-33) viewed emotional crowdfunding project images and made donation decisions. Raw light-intensity tables were converted to SNIRF without filtering or resampling.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -31,12 +31,12 @@
       "term": "donation intention"
     },
     {
-      "term": "emotional images"
+      "term": "emotion"
     },
     {
-      "term": "Spectroscopy, Near-Infrared",
+      "term": "Decision Making",
       "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+      "value_uri": "http://id.nlm.nih.gov/mesh/D003657"
     }
   ],
   "related_identifiers": [
@@ -77,8 +77,6 @@
   "formats": [
     ".json",
     ".md",
-    ".pdf",
-    ".png",
     ".py",
     ".sh",
     ".snirf",
@@ -89,5 +87,5 @@
     ".yml",
     ".zip"
   ],
-  "source_hash": "15e4db3f98e8f1fc3ed3de91466ee579cf16efc0cfbfd5390db0316b5196d0ca"
+  "source_hash": "29bee902c0df2123e2198e3792a1d43f8c36c7ec114e26503a6e8f03604ab55e"
 }
