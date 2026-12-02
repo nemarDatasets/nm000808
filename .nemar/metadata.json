@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Charitable crowdfunding donation-intention estimation depending on emotional project images using fNIRS-based functional connectivity (fNIRS)",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 64 participants performing an online charitable crowdfunding donation task with emotional project images. It was collected to estimate donation intention from fNIRS-based functional connectivity. Data are converted to BIDS-NIRS (SNIRF) from the public figshare release and include 640 events across all runs.",
-  "methods_description": "Recordings used an OBELAB NIRSIT Lite high-density continuous-wave fNIRS device with dual wavelengths (780/850 nm) and 15 channels, sampled at about 8.138 Hz. Participants (32 male, 32 female, aged 20-33) viewed emotional crowdfunding project images and made donation decisions. Raw light-intensity tables were converted to SNIRF without filtering or resampling.",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 64 young adults (32 male, 32 female) who made donation decisions while viewing emotional (negative) charitable crowdfunding project images. It was collected to estimate donation intention from fNIRS-based functional connectivity. The data were recorded with a 15-channel NIRSIT Lite system at two wavelengths (780/850 nm) and converted to BIDS-NIRS (SNIRF).",
+  "methods_description": "Continuous-wave fNIRS was recorded with an OBELAB NIRSIT Lite high-density device (five dual-wavelength 780/850 nm laser sources, seven photodetectors, 15 channels) sampled at about 8.138 Hz while participants performed a donation decision task with emotional crowdfunding images. Raw light-intensity tables were converted to SNIRF with event markers as stimulus events.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -25,7 +25,7 @@
       "term": "functional connectivity"
     },
     {
-      "term": "charitable crowdfunding"
+      "term": "crowdfunding"
     },
     {
       "term": "donation intention"
@@ -54,6 +54,11 @@
       "identifier": "https://nemar.org/dataset/nm000808",
       "identifier_type": "URL",
       "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "10.1371/journal.pone.0303144.s001",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
     }
   ],
   "funding_references": [
@@ -80,12 +85,10 @@
     ".py",
     ".sh",
     ".snirf",
-    ".tif",
     ".tsv",
     ".txt",
-    ".xls",
     ".yml",
     ".zip"
   ],
-  "source_hash": "29bee902c0df2123e2198e3792a1d43f8c36c7ec114e26503a6e8f03604ab55e"
+  "source_hash": "83605d664f490fe8b0b40680d4815bf62c1b4c72f5c538eb8d2478a1e9c00502"
 }
