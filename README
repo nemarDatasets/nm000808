@@ -13,7 +13,7 @@ Charitable fundraising increasingly relies on online crowdfunding platforms. Pro
 ## Source
 
 - Repository: figshare (figshare_collection:7223389)
-- Dataset DOI: https://doi.org/10.1371/journal.pone.0303144
+- Dataset DOI: https://doi.org/10.1371/journal.pone.0303144.s001 (https://plos.figshare.com/articles/dataset/25775125)
 - Creators (repository metadata): SuJin Bak; Minsun Yeu; Dongwon Min; Jaehoon Lee; Jichai Jeong
 - Publication year: 2024
 - Licence stated by the source: CC-BY-4.0
@@ -66,7 +66,7 @@ Charitable fundraising increasingly relies on online crowdfunding platforms. Pro
 
 ## Source data, code and quality checks (version 1.0.2)
 
-- sourcedata/figshare_7223389/: the original release files exactly as downloaded (see sourcedata/README for origin, retrieval date, checksums, licence and the files left out by the privacy screen).
+- sourcedata/figshare_7223389/: the original data archive (pone.0303144.s001.zip) as downloaded; the 6 PLOS article figure TIFFs (pone.0303144.g001-g006.tif) and 2 paper result tables (Table 1-2.xls) were removed (see CHANGES and sourcedata/README).
 - code/: the conversion code and inputs used for this copy, run.sh to reproduce it from sourcedata/, review and gate reports.
 - code/processing/: one-command fNIRS processing (`python code/processing/fnirs_pipeline.py --config code/processing/config.py`), see code/processing/README.
 - code/qc/: unit check OK (raw (note): 7% of channels have non-positive samples, 7% a median <= 0 (dark / disconnected channels or a device offset; most channels positive)); channel layout CONSISTENT, 6 outlier recordings.

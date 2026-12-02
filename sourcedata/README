@@ -1,12 +1,12 @@
 # sourcedata of this NEMAR copy
 
-## figshare_7223389/: the original release, exactly as downloaded
+## figshare_7223389/: the original data archive (paper figures and tables removed)
 
-- Source: figshare figshare_collection:7223389, DOI https://doi.org/10.1371/journal.pone.0303144, URL unknown
+- Source: PLOS Figshare dataset 25775125 (figshare_collection:7223389), DOI https://doi.org/10.1371/journal.pone.0303144.s001, URL https://plos.figshare.com/articles/dataset/25775125
 - Title (repository metadata): Charitable crowdfunding donation-intention estimation depending on emotional project images using fNIRS-based functional connectivity Charitable crowdfunding donation-intention estimation depending on
 - Retrieved: 2026-11-03T23:46:41Z by the fNIRS census downloader (files fetched from the repository API; the repository checksum of each file was checked at download where the repository publishes one).
 - Licence stated by the source: CC-BY-4.0 (licence of the collection's member articles); see LICENCE-source.txt.
-- Files: 9 of 9 original files (71,078,526 of 71,078,526 bytes), same relative paths as released. Archives are kept as released (not unpacked).
+- Files: 1 of 9 original collection files retained (25775125/pone.0303144.s001.zip); the 6 PLOS article figure TIFFs (pone.0303144.g001-g006.tif) and 2 paper result tables (Table 1-2.xls) were removed on 2026-12-02 and remain available from the source repository. Archives are kept as released (not unpacked).
 - Checksums: figshare_7223389/MANIFEST.tsv lists path, bytes, sha256 and md5 of every included file and the repository checksum (match / n/a when the repository publishes none). Repository checksum checks: {"repo_checksum_md5_match": 9}.
 - Download receipts of our downloader (DONE, receipt.json, *.verified checksum files: 11 files) are not part of the release and are not included.
 
