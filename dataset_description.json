@@ -24,7 +24,8 @@
   "SourceDatasets": [
     {
       "URL": "https://plos.figshare.com/articles/dataset/25775125",
-      "DOI": "10.1371/journal.pone.0303144.s001"
+      "DOI": "10.1371/journal.pone.0303144.s001",
+      "Version": "1"
     }
   ],
   "HowToAcknowledge": "Please cite the original data release and the associated paper (doi:10.1371/journal.pone.0303144).",
