@@ -209,7 +209,7 @@ NEMAR BIDS deposit of a public fNIRS data release, converted to BIDS-NIRS (BIDS 
 
 ## Original description (repository metadata, shortened)
 
-Charitable fundraising increasingly relies on online crowdfunding platforms. Project images of charitable crowdfunding use emotional appeals to promote helping behavior. Negative emotions are commonly used to motivate helping behavior because the image of a happy child may not motivate donors to [...]
+Charitable fundraising increasingly relies on online crowdfunding platforms. Project images of charitable crowdfunding use emotional appeals to promote helping behavior. Negative emotions are commonly used to motivate helping behavior because the image of a happy child may not motivate donors to ...
 
 ## Source
 
