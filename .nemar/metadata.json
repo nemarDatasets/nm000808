@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Charitable crowdfunding donation-intention estimation depending on emotional project images using fNIRS-based functional connectivity (fNIRS)",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 64 participants who made charitable donation decisions while viewing emotional crowdfunding project images. It supports estimating donation intention from fNIRS-based functional connectivity. Data were recorded with a 15-channel, dual-wavelength (780/850 nm) NIRSIT Lite system at about 8.14 Hz and converted to BIDS-NIRS (SNIRF).",
-  "methods_description": "Sixty-four participants (32 male, 32 female; ages 20-33) from Korea University performed a donation decision task with emotional crowdfunding images. Signals were acquired with an OBELAB NIRSIT Lite fNIRS device (5 dual-wavelength 780/850 nm laser sources, 7 detectors, 15 channels) sampled at 8.138 Hz. Raw CW amplitude data were converted to SNIRF without filtering or resampling.",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 64 healthy participants (32 male, 32 female; ages 20-33) who made donation decisions while viewing emotional project images from charitable crowdfunding campaigns. Recordings were made with a 15-channel, dual-wavelength (780/850 nm) NIRSIT Lite device sampled at about 8.14 Hz. The data support estimation of donation intention from fNIRS-based functional connectivity. This copy is converted to BIDS-NIRS in SNIRF format.",
+  "methods_description": "Prefrontal fNIRS was recorded with an OBELAB NIRSIT Lite high-density device (continuous wave, 780 and 850 nm, 15 channels, 8.138 Hz sampling) while participants performed a donation task with emotional crowdfunding project images. Per-participant xlsx exports were merged across wavelengths and converted to SNIRF 1.1 with event markers as stimulus groups.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -31,18 +31,12 @@
       "term": "donation intention"
     },
     {
-      "term": "emotional images"
+      "term": "emotion"
     },
     {
       "term": "Spectroscopy, Near-Infrared",
       "subject_scheme": "MeSH",
-      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
       "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
-    },
-    {
-      "term": "Emotions",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004644"
     }
   ],
   "related_identifiers": [
@@ -97,5 +91,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "8d48cebc270f036120a9dcc5fbcfc701c0f18702627af46a4793aba736f61f4a"
+  "source_hash": "68fa4415277dbcc798642b58e74ed1278c98fe2062e5fe11e81d0d7f5ee3aa5a"
 }
