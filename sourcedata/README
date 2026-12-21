@@ -6,7 +6,7 @@
 - Title (repository metadata): Charitable crowdfunding donation-intention estimation depending on emotional project images using fNIRS-based functional connectivity Charitable crowdfunding donation-intention estimation depending on
 - Retrieved: 2026-11-03T23:46:41Z by the fNIRS census downloader (files fetched from the repository API; the repository checksum of each file was checked at download where the repository publishes one).
 - Licence stated by the source: CC-BY-4.0 (licence of the collection's member articles); see LICENCE-source.txt.
-- Files: 1 of 9 original collection files retained (25775125/pone.0303144.s001.zip); the 6 PLOS article figure TIFFs (pone.0303144.g001-g006.tif) and 2 paper result tables (Table 1-2.xls) were removed on 2026-12-02 and remain available from the source repository. Archives are kept as released (not unpacked).
+- Files: 1 of 9 original collection items retained (`25775125/pone.0303144.s001.zip`), unpacked in place under `figshare_7223389/25775125/pone.0303144.s001/` into 256 lossless per-sheet `.csv` tables from the 64 participant `.xlsx` workbooks (`D780`, `D850`, `Short_ch`, `Add_info`); the 6 PLOS article figure TIFFs and 2 paper result `.xls` tables remain omitted and available from the upstream source.
 - Checksums: figshare_7223389/MANIFEST.tsv lists path, bytes, sha256 and md5 of every included file and the repository checksum (match / n/a when the repository publishes none). Repository checksum checks: {"repo_checksum_md5_match": 9}.
 - Download receipts of our downloader (DONE, receipt.json, *.verified checksum files: 11 files) are not part of the release and are not included.
 
@@ -19,4 +19,4 @@ Every original file was screened (archives and office files member by member, HD
 
 ## paper/
 
-
+- `paper/10.1371_journal.pone.0303144.txt`: plain-text extract of the associated open-access PLoS ONE article (`doi:10.1371/journal.pone.0303144`, CC-BY-4.0; original PDF omitted; provenance in `paper/LICENSE.txt`).

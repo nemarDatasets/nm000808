@@ -21,7 +21,7 @@ Charitable fundraising increasingly relies on online crowdfunding platforms. Pro
 
 ## Contents of this copy
 
-- Recordings converted: 64 of 64 selected (table files in the release); subjects: 64; total duration: 6.025 h.
+- Recordings converted: 64 SNIRF recordings across 64 participants (`sub-01` to `sub-64`, 0 sessions); 30 channels per recording (15 source-detector pairs x 2 wavelengths, 780 and 850 nm); sampling rate 8.14 Hz (8.138 Hz); total duration: 6.025 h; license: CC-BY-4.0 (`LICENSE`).
 - fNIRS recording files found by the census, by format: {'table': 64}. Only the table files were converted.
 - Other files in the release, not converted (file type: count, from the census inventory): {'tif': 6, 'xls': 2}. They stay available from the source repository.
 - Tasks (BIDS task labels): donation.
@@ -38,7 +38,7 @@ Charitable fundraising increasingly relies on online crowdfunding platforms. Pro
 
 - signal tables were written to SNIRF 1.1. Raw light-intensity columns became CW amplitude channels (SNIRF dataType 1, one channel per source-detector pair and wavelength); values are unchanged. The tables carry no probe pair list, so source/detector indices are the channel numbers of the export (S<k>_D<k>), not optode identities; no positions are stored (optodes n/a). Event codes from the marker (or Task) column became stim groups.
 - OBELAB NIRSIT Lite xlsx per participant with the two wavelengths in two sheets D780 and D850 (row 1 'SNR : ' + 15 values, row 2 'Time, Marker, ch1..ch15', then samples; lane 7 tables inspect/figshare_collection_7223389.txt) merged into one recording. Paper (PMC11078340): "A high-density fNIRS device (NIRSIT Lite", "five dual-wavelength (780/850 nm) laser diodes and seven photodetectors, resulting in 15 channels"; paper PLoS One 2024 doi 10.1371/journal.pone.0303144 (PMC11078340): "The optical signal variation of each channel was sampled at 8.138 Hz" (= the 0.12288 s Time steps); time from the Time column
-- Subject labels: plain source codes are kept; other source codes (names, initials, dates in folder names) are replaced by p###. The mapping from source codes to BIDS labels is included as sourcedata/subject_map.tsv (columns source_code and bids_label; the source codes are the folder or file codes of the public release).
+- Subject labels: plain source codes are kept; other source codes (names, initials, dates in folder names) are replaced by p###. The source-to-BIDS participant mapping table is omitted from public BIDS distribution for privacy.
 - No signal was filtered, resampled, cropped or rescaled. The conversion was checked by re-reading every output SNIRF and comparing samples, time vector and channel list with the source file (all equal), and by counting events independently in the source.
 - Notes from the readers: one recording released as 1 files (d780, d850); channels merged, time from the first file; signal table without a probe layout: source/detector indices are the table channel numbers.
 
@@ -66,7 +66,7 @@ Charitable fundraising increasingly relies on online crowdfunding platforms. Pro
 
 ## Source data, code and quality checks (version 1.0.2)
 
-- sourcedata/figshare_7223389/: the original data archive (pone.0303144.s001.zip) as downloaded; the 6 PLOS article figure TIFFs (pone.0303144.g001-g006.tif) and 2 paper result tables (Table 1-2.xls) were removed (see CHANGES and sourcedata/README).
+- sourcedata/figshare_7223389/: the PLOS Figshare dataset supplement (`10.1371/journal.pone.0303144.s001`, item `25775125`, CC-BY-4.0) unpacked in place under `sourcedata/figshare_7223389/25775125/pone.0303144.s001/` (256 plain-text `.csv` sheet tables losslessly extracted from the 64 upstream OBELAB NIRSIT Lite `.xlsx` participant workbooks across sheets `D780`, `D850`, `Short_ch`, and `Add_info`; 263 total files in `sourcedata/`); the 6 PLOS article figure TIFFs and 2 paper result `.xls` tables remain omitted (see `sourcedata/README`).
 - code/: the conversion code and inputs used for this copy, run.sh to reproduce it from sourcedata/, review and gate reports.
 - code/processing/: one-command fNIRS processing (`python code/processing/fnirs_pipeline.py --config code/processing/config.py`), see code/processing/README.
 - code/qc/: unit check OK (raw (note): 7% of channels have non-positive samples, 7% a median <= 0 (dark / disconnected channels or a device offset; most channels positive)); channel layout CONSISTENT, 6 outlier recordings.
@@ -84,3 +84,11 @@ Charitable fundraising increasingly relies on online crowdfunding platforms. Pro
 ## SNIRF container notes
 - Optode positions are stored as NaN in the SNIRF probe: the conversion kept only positions stored inside the original recording files, and these carried none (earlier versions of these files held zeros, which are not positions). Positions kept elsewhere in the original release (for example probe or layout files) may still be recovered.
 - All 64 files open with `mne.io.read_raw_snirf` (MNE-Python 1.13.2) and pass the pysnirf2 validator; the data arrays are identical to the previous version.
+
+## Directory layout
+
+- `.bidsignore`, `CHANGES`, `LICENSE`, `README`, `dataset_description.json`, `participants.json`, `participants.tsv`, `task-donation_events.json`: dataset-level BIDS metadata, official license text, participant table, and root event definitions.
+- `sub-01/nirs/` .. `sub-64/nirs/` (64 participants, 64 SNIRF recordings): `*_task-donation_nirs.snirf`, `*_task-donation_nirs.json`, `*_task-donation_channels.tsv` (30 channels/run at 8.14 Hz / 8.138 Hz), `*_task-donation_events.tsv`, `*_optodes.tsv`, `*_coordsystem.json`.
+- `derivatives/neuralreport/`: derived BIDS outputs (`README.md`, `dataset_description.json`, `report.html`, `summary.json`).
+- `code/`: BIDS conversion, processing, quality-control, and verification scripts/reports (`code/README`, `code/conversion/`, `code/paper_match/`, `code/pipeline/`, `code/processing/`, `code/qc/`, `code/review/`, `code/summary.json`, `code/track2/`).
+- `sourcedata/`: unpacked PLOS Figshare supplement tables under `sourcedata/figshare_7223389/25775125/pone.0303144.s001/` (256 per-sheet CSV files), `MANIFEST.tsv`, `MANIFEST_masked.tsv`, `EXCLUDED.tsv`, `sourcedata/paper/10.1371_journal.pone.0303144.txt`, `sourcedata/paper/LICENSE.txt`, `sourcedata/LICENCE-source.txt`, and `sourcedata/README` (263 files total).

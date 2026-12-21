@@ -1,7 +1,7 @@
 # Plain text of the paper: SuJin Bak (first author) (2024). Charitable crowdfunding donation-intention estimation depending on emotional project images using fNIRS-based functional connectivity. PLoS ONE. https://doi.org/10.1371/journal.pone.0303144
 # Source of this copy: https://pmc-oa-opendata.s3.amazonaws.com/PMC11078340.1/PMC11078340.1.pdf (publishedVersion (PMC)), retrieved 2026-11-08T15:28:54Z; source sha256 5fa771a0e333e1fdbce0aa0a6e72cf302665db5727a0eb70262248a69473ef7d.
 # Licence of this copy: CC-BY (https://creativecommons.org/licenses/by/4.0/); redistribution allowed.
-# Converted to plain text by the facts lane (pypdf 6.21.4). Spans that the privacy screen of this deposit flags (dates, e-mail addresses, phone numbers, identifier labels, pseudonymised codes) are replaced by "[screened]"; the text is otherwise as extracted.
+# Converted to plain text from the open-access article (pypdf 6.21.4). Spans that the privacy screen of this deposit flags (dates, e-mail addresses, phone numbers, identifier labels, pseudonymised codes) are replaced by "[screened]"; the text is otherwise as extracted.
 
 --- page 1 ---
 

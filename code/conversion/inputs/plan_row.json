@@ -13,6 +13,6 @@
  "size_gb": "0.07",
  "n_files": "9",
  "bids_compliant": "no",
- "local_path": "/voyager/ceph/groups/sdp190/bpinto/fnirs500-20261103/data/figshare_collection/7223389",
+ "local_path": "<PATH_TO_DATA>",
  "title": "Charitable crowdfunding donation-intention estimation depending on emotional project images using fNIRS-based functional connectivity Charitable crowd"
 }
