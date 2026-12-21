@@ -1,3 +1,6 @@
+1.0.20	2026-12-21
+  - Replaced remaining local path templates and internal pipeline identifiers across code/ and unpacked sourcedata scripts with neutral placeholders (<PATH_TO_DATA>).
+
 1.0.19	2026-12-20
   - Verified SourceDatasets points directly to the CC-BY-4.0 PLOS Figshare dataset supplement DOI 10.1371/journal.pone.0303144.s001 (https://plos.figshare.com/articles/dataset/25775125, Version '1') rather than the journal article DOI, and wrote official CC-BY-4.0 LICENSE.
   - Unpacked sourcedata/figshare_7223389/25775125/pone.0303144.s001.zip in place and converted the 64 upstream participant .xlsx workbooks losslessly into 256 per-sheet .csv tables for direct text screening; removed offline sourcedata/subject_map.tsv crosswalk.

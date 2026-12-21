@@ -15,7 +15,7 @@
   ],
   "GeneratedBy": [
     {
-      "Name": "fnirs_bids converter (ieeg-discovery-agent, scripts/fnirs_bids)",
+      "Name": "fnirs_bids converter",
       "Version": "8c75b92dc1",
       "CodeURL": "https://github.com/nemarDatasets/nm000808/tree/main/code",
       "Description": "Conversion of the public release to BIDS-NIRS"
@@ -35,5 +35,5 @@
   "Funding": [
     "the Ministry of Education of the Republic of Korea and the National Research Foundation of Korea, NRF-2023S1A5A8076043; NRF-2021S1A5A2A01067613"
   ],
-  "Version": "1.0.19"
+  "Version": "1.0.20"
 }
