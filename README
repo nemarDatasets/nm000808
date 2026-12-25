@@ -1,5 +1,7 @@
 # Charitable crowdfunding donation-intention estimation depending on emotional project images using fNIRS-based functional connectivity (fNIRS)
 
+The original source files (sourcedata/) are not part of this NEMAR copy: they were removed on 2026-12-25. Statements below about sourcedata/ describe earlier versions.
+
 In short: fNIRS with motion of connectivity during donation decisions for emotional crowdfunding images (Bak et al. 2024).
 
 [![Paper DOI](https://img.shields.io/badge/Paper%20DOI-10.1371%2Fjournal.pone.0303144-blue)](https://doi.org/10.1371/journal.pone.0303144)
