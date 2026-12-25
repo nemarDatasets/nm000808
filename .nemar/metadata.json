@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Charitable crowdfunding donation-intention estimation depending on emotional project images using fNIRS-based functional connectivity (fNIRS)",
-  "description": "This dataset contains fNIRS recordings from 64 participants (32 male, 32 female; ages 20-33) who made donation decisions while viewing emotional charitable crowdfunding project images. Data were acquired with an OBELAB NIRSIT Lite device (780 and 850 nm, 15 channels, 8.138 Hz) and converted to BIDS-NIRS in SNIRF format. The dataset supports estimation of donation intention from fNIRS-based functional connectivity.",
-  "methods_description": "Recordings were made with a high-density continuous-wave fNIRS device (OBELAB NIRSIT Lite, dual-wavelength 780/850 nm laser diodes, 15 channels) sampled at about 8.138 Hz while participants performed a donation decision task with emotional crowdfunding images. Per-participant xlsx exports were converted to SNIRF 1.1 with stimulus markers as events.",
+  "description": "This dataset contains fNIRS recordings from 64 participants (32 male, 32 female; ages 20-33) who made donation decisions while viewing emotional (negative) charitable crowdfunding project images. Recordings were made with a 15-channel, dual-wavelength (780/850 nm) NIRSIT Lite system. The data support estimating donation intention from fNIRS-based functional connectivity. This is a BIDS-NIRS (SNIRF) conversion of a public figshare release.",
+  "methods_description": "Recordings used an OBELAB NIRSIT Lite high-density fNIRS device with dual-wavelength (780 and 850 nm) laser diodes and photodetectors, giving 15 channels sampled at about 8.138 Hz. Participants performed a donation task in which they viewed emotional crowdfunding project images. Raw CW amplitude tables were converted to SNIRF without filtering or resampling.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -80,7 +80,6 @@
     "322 MB (460 files)"
   ],
   "formats": [
-    ".csv",
     ".html",
     ".json",
     ".md",
@@ -91,5 +90,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "161d095e8479642f5541b726d972fd5020e65beca7456a24f0bdbaa4f4a4ca67"
+  "source_hash": "b87ff3644748aa7f74e9addcb2ca9adb019209dd28d093ebf1dd31234427f143"
 }
