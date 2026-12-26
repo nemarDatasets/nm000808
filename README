@@ -1,7 +1,7 @@
 # Charitable crowdfunding donation-intention estimation depending on emotional project images using fNIRS-based functional connectivity (fNIRS)
 
 
-In short: fNIRS with motion of connectivity during donation decisions for emotional crowdfunding images (Bak et al. 2024).
+In short: fNIRS-based functional connectivity for estimating charitable crowdfunding donation intention from emotional project images (Bak et al. 2024).
 
 [![Paper DOI](https://img.shields.io/badge/Paper%20DOI-10.1371%2Fjournal.pone.0303144-blue)](https://doi.org/10.1371/journal.pone.0303144)
 
@@ -65,7 +65,7 @@ Charitable fundraising increasingly relies on online crowdfunding platforms. Pro
 - Short_ch (ch16-21, all 0 in the inspected file) and Add_info (IMU, gains) sheets not converted; signal unit not stated -> n/a.
 - Marker codes from the D780 sheet kept as trial_type codes (meaning not stated in the release); the D850 Marker column is identical in the checked file.
 
-## Source data, code and quality checks (version 1.0.2)
+## Source data, code and quality checks
 
 - code/processing/: one-command fNIRS processing (`python code/processing/fnirs_pipeline.py --config code/processing/config.py`), see code/processing/README.
 - code/qc/: unit check OK (earlier sample check noted 7% non-positive channels; full 64-run scan above finds 3 of 1920 channel recordings, 0.1% of all samples); channel layout CONSISTENT, 6 outlier recordings.
