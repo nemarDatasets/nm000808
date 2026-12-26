@@ -1,6 +1,5 @@
 # Charitable crowdfunding donation-intention estimation depending on emotional project images using fNIRS-based functional connectivity (fNIRS)
 
-The original source files (sourcedata/) are not part of this NEMAR copy: they were removed on 2026-12-25. Statements below about sourcedata/ describe earlier versions.
 
 In short: fNIRS with motion of connectivity during donation decisions for emotional crowdfunding images (Bak et al. 2024).
 
@@ -68,8 +67,6 @@ Charitable fundraising increasingly relies on online crowdfunding platforms. Pro
 
 ## Source data, code and quality checks (version 1.0.2)
 
-- sourcedata/figshare_7223389/: the PLOS Figshare dataset supplement (`10.1371/journal.pone.0303144.s001`, item `25775125`, CC-BY-4.0) unpacked in place under `sourcedata/figshare_7223389/25775125/pone.0303144.s001/` (256 plain-text `.csv` sheet tables losslessly extracted from the 64 upstream OBELAB NIRSIT Lite `.xlsx` participant workbooks across sheets `D780`, `D850`, `Short_ch`, and `Add_info`; 263 total files in `sourcedata/`); the 6 PLOS article figure TIFFs and 2 paper result `.xls` tables remain omitted (see `sourcedata/README`).
-- code/: the conversion code and inputs used for this copy, run.sh to reproduce it from sourcedata/, review and gate reports.
 - code/processing/: one-command fNIRS processing (`python code/processing/fnirs_pipeline.py --config code/processing/config.py`), see code/processing/README.
 - code/qc/: unit check OK (raw (note): 7% of channels have non-positive samples, 7% a median <= 0 (dark / disconnected channels or a device offset; most channels positive)); channel layout CONSISTENT, 6 outlier recordings.
 
@@ -93,4 +90,3 @@ Charitable fundraising increasingly relies on online crowdfunding platforms. Pro
 - `sub-01/nirs/` .. `sub-64/nirs/` (64 participants, 64 SNIRF recordings): `*_task-donation_nirs.snirf`, `*_task-donation_nirs.json`, `*_task-donation_channels.tsv` (30 channels/run at 8.14 Hz / 8.138 Hz), `*_task-donation_events.tsv`, `*_optodes.tsv`, `*_coordsystem.json`.
 - `derivatives/neuralreport/`: derived BIDS outputs (`README.md`, `dataset_description.json`, `report.html`, `summary.json`).
 - `code/`: BIDS conversion, processing, quality-control, and verification scripts/reports (`code/README`, `code/conversion/`, `code/paper_match/`, `code/pipeline/`, `code/processing/`, `code/qc/`, `code/review/`, `code/summary.json`, `code/track2/`).
-- `sourcedata/`: unpacked PLOS Figshare supplement tables under `sourcedata/figshare_7223389/25775125/pone.0303144.s001/` (256 per-sheet CSV files), `MANIFEST.tsv`, `MANIFEST_masked.tsv`, `EXCLUDED.tsv`, `sourcedata/paper/10.1371_journal.pone.0303144.txt`, `sourcedata/paper/LICENSE.txt`, `sourcedata/LICENCE-source.txt`, and `sourcedata/README` (263 files total).
