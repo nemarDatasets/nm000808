@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Charitable crowdfunding donation-intention estimation depending on emotional project images using fNIRS-based functional connectivity (fNIRS)",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 64 participants performing an online charitable crowdfunding donation task with emotional project images. It was collected to estimate donation intention from fNIRS-based functional connectivity. Data were recorded with an OBELAB NIRSIT Lite device (780/850 nm, 15 channels, about 8.14 Hz) and converted to BIDS-NIRS in SNIRF format.",
-  "methods_description": "fNIRS was recorded with an OBELAB NIRSIT Lite high-density device using dual-wavelength (780/850 nm) laser diodes and photodetectors, giving 15 channels sampled at 8.138 Hz. 64 participants (32 males and 32 females, aged 20-33) performed a donation decision task with positive, negative and neutral project images. Raw continuous-wave amplitude data were converted to SNIRF without filtering or resampling.",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 64 participants who viewed emotional charitable crowdfunding project images and made donation decisions. It was collected to estimate donation intention from fNIRS-based functional connectivity. The released archive includes only the negative-image condition, recorded with a 15-channel NIRSIT Lite device at 780 and 850 nm, and has been converted to BIDS-NIRS (SNIRF).",
+  "methods_description": "Recordings were acquired with an OBELAB NIRSIT Lite continuous-wave fNIRS device (780/850 nm, 15 channels, 8.138 Hz sampling) while 64 participants performed an online donation task with emotional project images. Event markers denote stimulus presentation. The original per-participant xlsx tables were converted to SNIRF without filtering or resampling.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -25,19 +25,18 @@
       "term": "functional connectivity"
     },
     {
-      "term": "charitable crowdfunding"
-    },
-    {
       "term": "donation intention"
     },
     {
-      "term": "emotion"
+      "term": "charitable crowdfunding"
     },
     {
-      "term": "Spectroscopy, Near-Infrared",
+      "term": "emotional images"
+    },
+    {
+      "term": "Decision Making",
       "subject_scheme": "MeSH",
-      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+      "value_uri": "http://id.nlm.nih.gov/mesh/D003657"
     }
   ],
   "related_identifiers": [
@@ -91,5 +90,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "af79a84a7f23eef79873f64ac4148665b07cb132174cd617cea8ed9eb1d21d4a"
+  "source_hash": "c47689c57a967a8ca929961d43c6d32e0f8ab63b459a2611b348fef3d6698ff7"
 }
