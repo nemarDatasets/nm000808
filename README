@@ -25,7 +25,7 @@ Charitable fundraising increasingly relies on online crowdfunding platforms. Pro
 - Recordings converted: 64 SNIRF recordings across 64 participants (`sub-01` to `sub-64`, 0 sessions); 30 channels per recording (15 source-detector pairs x 2 wavelengths, 780 and 850 nm); sampling rate 8.14 Hz (8.138 Hz); total duration: 6.025 h; license: CC-BY-4.0 (`LICENSE`).
 - fNIRS recording files found by the census, by format: {'table': 64}. Only the table files were converted.
 - Other files in the release, not converted (file type: count, from the census inventory): {'tif': 6, 'xls': 2}. They stay available from the source repository.
-- Tasks (BIDS task labels): donation.
+- Tasks (BIDS task labels): donation (only the negative-image condition is present in the released archive).
 - BIDS channel types in the converted files (channel count over all runs): {'NIRSCWAMPLITUDE': 1920}. channels.tsv units are n/a unless the SNIRF file states a dataUnit.
 
 ## Participants
@@ -68,7 +68,7 @@ Charitable fundraising increasingly relies on online crowdfunding platforms. Pro
 ## Source data, code and quality checks (version 1.0.2)
 
 - code/processing/: one-command fNIRS processing (`python code/processing/fnirs_pipeline.py --config code/processing/config.py`), see code/processing/README.
-- code/qc/: unit check OK (raw (note): 7% of channels have non-positive samples, 7% a median <= 0 (dark / disconnected channels or a device offset; most channels positive)); channel layout CONSISTENT, 6 outlier recordings.
+- code/qc/: unit check OK (earlier sample check noted 7% non-positive channels; full 64-run scan above finds 3 of 1920 channel recordings, 0.1% of all samples); channel layout CONSISTENT, 6 outlier recordings.
 
 ## Paper and verification
 
@@ -76,7 +76,7 @@ Charitable fundraising increasingly relies on online crowdfunding platforms. Pro
 - Association with this dataset: confirmed (data statement: figshare collection 7223389 carries the paper's abstract; deposit cites the paper DOI / deposit ReferencesAndLinks doi:10.1371/journal.pone.0303 ...; N: 64 participants / deposit 64 sub-* folders; task: online donation task with positive/negative/neutral project images / deposit TaskName donation; device: NIRSIT Lite (OBELAB), 780/850 nm, 8.138 Hz, 5 sources x 7 detectors, 15 channels / deposit OBELAB NIRSIT Lite, 8.13802 Hz, 780/850, 15 pairs; authors: Bak S., Yeu M., Min D., Lee J., Jeong J. (PLOS ONE 2024) / deposit Authors: SuJin Bak; Minsun Yeu; Dongwon Min; Jaehoon Lee; Jichai Jeong).
 - Agrees (6): device.make (OBELAB); device.model (NIRSIT Lite); device.wavelengths_nm (780, 850); device.sampling_rate_hz (8.138); placement.n_channels (15); participants.n (64).
 - Filled in from the paper (1): EthicsApprovals = All experimental procedures were approved by the Korea University Institutional Review Board (KUIRB-2022-0318-01). in dataset_description.json (doi:10.1371/journal.pone.0303144, page 3, paragraph 18).
-- Stated by the paper, not in the BIDS metadata of this deposit (documented in MATCH.md, not written into data or participant files) (7): placement.sd_distance_mm (30); placement.regions (prefrontal cortex (right and left)); participants.age_mean (25.67); participants.age_sd (2.69); participants.age_range (20, 33); participants.age_unit (years); participants.population (adults).
+- Stated by the paper, not in the BIDS metadata of this deposit (not written into data or participant files) (7): placement.sd_distance_mm (30); placement.regions (prefrontal cortex (right and left)); participants.age_mean (25.67); participants.age_sd (2.69); participants.age_range (20, 33); participants.age_unit (years); participants.population (adults).
 - Disagrees (2): placement.n_sources: deposit 15, paper 5; placement.n_detectors: deposit 15, paper 7. The data were kept; see Known issues.
 - Ethics (paper): "All experimental procedures were approved by the Korea University Institutional Review Board (KUIRB-2022-0318-01)." (doi:10.1371/journal.pone.0303144, page 3, paragraph 18); consent: "All participants provided written informed consent to participate in the study.".
 ## SNIRF container notes
@@ -85,6 +85,7 @@ Charitable fundraising increasingly relies on online crowdfunding platforms. Pro
 
 ## Directory layout
 
+- `code/`: conversion, processing, and quality-check scripts.
 - `.bidsignore`, `CHANGES`, `LICENSE`, `README`, `dataset_description.json`, `participants.json`, `participants.tsv`, `task-donation_events.json`: dataset-level BIDS metadata, official license text, participant table, and root event definitions.
 - `sub-01/nirs/` .. `sub-64/nirs/` (64 participants, 64 SNIRF recordings): `*_task-donation_nirs.snirf`, `*_task-donation_nirs.json`, `*_task-donation_channels.tsv` (30 channels/run at 8.14 Hz / 8.138 Hz), `*_task-donation_events.tsv`, `*_optodes.tsv`, `*_coordsystem.json`.
 - `derivatives/neuralreport/`: derived BIDS outputs (`README.md`, `dataset_description.json`, `report.html`, `summary.json`).
