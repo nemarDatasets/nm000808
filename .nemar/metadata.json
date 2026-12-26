@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Charitable crowdfunding donation-intention estimation depending on emotional project images using fNIRS-based functional connectivity (fNIRS)",
-  "description": "This dataset contains fNIRS recordings from 64 participants (32 male, 32 female; ages 20-33) who made donation decisions while viewing emotional (negative) charitable crowdfunding project images. Recordings were made with a 15-channel, dual-wavelength (780/850 nm) NIRSIT Lite system. The data support estimating donation intention from fNIRS-based functional connectivity. This is a BIDS-NIRS (SNIRF) conversion of a public figshare release.",
-  "methods_description": "Recordings used an OBELAB NIRSIT Lite high-density fNIRS device with dual-wavelength (780 and 850 nm) laser diodes and photodetectors, giving 15 channels sampled at about 8.138 Hz. Participants performed a donation task in which they viewed emotional crowdfunding project images. Raw CW amplitude tables were converted to SNIRF without filtering or resampling.",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 64 participants performing an online charitable crowdfunding donation task with emotional project images. It was collected to estimate donation intention from fNIRS-based functional connectivity. Data were recorded with an OBELAB NIRSIT Lite device (780/850 nm, 15 channels) and converted to BIDS-NIRS in SNIRF format.",
+  "methods_description": "Recordings were acquired with an OBELAB NIRSIT Lite high-density fNIRS device (dual-wavelength 780/850 nm, 15 channels, sampling rate about 8.14 Hz) while 64 participants (32 male, 32 female, aged 20-33) performed a donation decision task with project images. Source tables were converted to SNIRF 1.1 as CW amplitude data without filtering or resampling.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -77,7 +77,7 @@
     "nirs"
   ],
   "sizes": [
-    "322 MB (460 files)"
+    "269 MB (204 files)"
   ],
   "formats": [
     ".html",
@@ -90,5 +90,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "b87ff3644748aa7f74e9addcb2ca9adb019209dd28d093ebf1dd31234427f143"
+  "source_hash": "d12f1aa8c079005703e920c0642649df111f17f847c9b6ba3247b0b89e29e9c3"
 }
