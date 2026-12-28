@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Charitable crowdfunding donation-intention estimation depending on emotional project images using fNIRS-based functional connectivity (fNIRS)",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 64 participants (32 male, 32 female; ages 20-33) who viewed emotional charitable crowdfunding project images in an online donation task. It was collected to estimate donation intention from fNIRS-based functional connectivity. The released archive contains only the negative-image condition and is converted to BIDS-NIRS (SNIRF).",
-  "methods_description": "Recordings used an OBELAB NIRSIT Lite high-density fNIRS device with 780 and 850 nm wavelengths, 15 channels, sampled at about 8.138 Hz. Participants performed an online donation task with project images, and stimulus markers were converted to events.",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 64 healthy adults (32 male, 32 female) who viewed emotional project images from charitable crowdfunding campaigns. The data support estimating donation intention from fNIRS-based functional connectivity. Recordings were made with a 15-channel, dual-wavelength (780 and 850 nm) continuous-wave device and converted to BIDS-NIRS (SNIRF). Only the negative-image condition is included in the released archive.",
+  "methods_description": "fNIRS was recorded with an OBELAB NIRSIT Lite continuous-wave system (780 and 850 nm, 15 channels, ~8.14 Hz sampling) while participants viewed emotional charitable crowdfunding project images in a donation task. Original per-participant xlsx tables were converted to SNIRF 1.1 without filtering or resampling; event markers became events.tsv files.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -36,7 +36,6 @@
     {
       "term": "Spectroscopy, Near-Infrared",
       "subject_scheme": "MeSH",
-      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
       "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     }
   ],
@@ -91,5 +90,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "c37e2d89c98a903623a09f1326264438124bf5470f0ad3a7aaeacf5b5aede627"
+  "source_hash": "40307f5b15a20f8e812c47ee829285ecab729094407de11bfa70e9f5980f5415"
 }
