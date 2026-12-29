@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Charitable crowdfunding donation-intention estimation depending on emotional project images using fNIRS-based functional connectivity (fNIRS)",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 64 healthy adults (32 male, 32 female) who viewed emotional project images from charitable crowdfunding campaigns. The data support estimating donation intention from fNIRS-based functional connectivity. Recordings were made with a 15-channel, dual-wavelength (780 and 850 nm) continuous-wave device and converted to BIDS-NIRS (SNIRF). Only the negative-image condition is included in the released archive.",
-  "methods_description": "fNIRS was recorded with an OBELAB NIRSIT Lite continuous-wave system (780 and 850 nm, 15 channels, ~8.14 Hz sampling) while participants viewed emotional charitable crowdfunding project images in a donation task. Original per-participant xlsx tables were converted to SNIRF 1.1 without filtering or resampling; event markers became events.tsv files.",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 64 healthy adults (32 male, 32 female) who viewed emotional project images from charitable crowdfunding campaigns. It was collected to estimate donation intention from fNIRS-based functional connectivity. Only the negative-image condition is present in the released archive. The data are converted to BIDS-NIRS (SNIRF) from a public figshare release.",
+  "methods_description": "Recordings were acquired with an OBELAB NIRSIT Lite high-density fNIRS device (780 and 850 nm dual-wavelength laser diodes, 15 channels) at about 8.138 Hz. Participants performed a donation task in which they viewed emotional project images, with stimulus markers recorded alongside the signal. Per-participant xlsx tables were merged and converted to SNIRF 1.1 without filtering or resampling.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -31,7 +31,7 @@
       "term": "donation intention"
     },
     {
-      "term": "emotional images"
+      "term": "emotion"
     },
     {
       "term": "Spectroscopy, Near-Infrared",
@@ -77,7 +77,7 @@
     "nirs"
   ],
   "sizes": [
-    "269 MB (204 files)"
+    "47.44 MB (65 files)"
   ],
   "formats": [
     ".html",
@@ -90,5 +90,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "40307f5b15a20f8e812c47ee829285ecab729094407de11bfa70e9f5980f5415"
+  "source_hash": "495c669ce879b32cdafc85eb78165137920bfa46813d0cfd73a311333b29ff01"
 }
